@@ -1,0 +1,22 @@
+# Secrets : ne jamais committer
+.env
+*.key
+
+# Données brutes (téléchargées depuis UCI, voir README)
+data/*
+!data/.gitkeep
+
+# Cache des réponses LLM (le journal logs/llm_calls.jsonl, lui, est versionné)
+cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Système / éditeurs
+.DS_Store
+.vscode/
+.idea/

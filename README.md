@@ -1,0 +1,53 @@
+# Démocratiser l'explicabilité d'un modèle d'IA grâce aux LLMs
+
+Projet du module Introduction à l'XAI (Master 1 Informatique, 2026-2027).
+Prédire le décrochage étudiant, expliquer les prédictions (SHAP/LIME, Anchors, DiCE),
+puis les traduire pour des non-experts avec 3 LLMs à API gratuite, évalués par un LLM-juge indépendant.
+
+Équipe : bayeass, Halimatou, Djiby. Rendu : 17 décembre 2026.
+
+## Installation
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env   # puis renseigner vos clés API (le fichier .env n'est jamais committé)
+```
+
+## Données
+
+Jeu de données UCI *Predict Students' Dropout and Academic Success* (CC BY 4.0, DOI 10.24432/C5MC89).
+Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/dataset/697/ et le placer dans `data/`.
+
+## Organisation
+
+| Dossier | Contenu |
+|---|---|
+| `notebooks/` | Notebooks des étapes 1 à 6 (données, modèles, choix de h, instances, XAI) |
+| `src/` | Code partagé, dont `llm_client.py` (cache, retries 429, journal JSONL) |
+| `prompts/` | Prompts versionnés (voir `prompts/README.md`) |
+| `outputs/xai/` | Explications XAI sérialisées pour les 15 instances |
+| `outputs/generations/` | Explications démocratisées (N1/N2/N3 × LLM) |
+| `outputs/judge/` | Évaluations du juge |
+| `logs/llm_calls.jsonl` | Journal complet des appels LLM (versionné) |
+| `dashboard/` | Tableau de bord interactif |
+
+## Étapes d'exécution
+
+À compléter au fur et à mesure (une commande par étape, dans l'ordre du pipeline).
+
+1. Données et exploration : `notebooks/01_...`
+2. Comparaison de modèles et choix de h : `notebooks/02_...`
+3. Instances et explications XAI : `notebooks/03_...`
+4. Génération par les LLMs : à compléter
+5. Évaluation par le juge : à compléter
+6. Tableau de bord : à compléter
+
+## Règles d'équipe
+
+- Une branche par personne (`bayeass`, `halimatou`, `djiby`), fusion dans `main` par pull request.
+- Aucune clé API dans le dépôt : vérifier `git status` avant chaque commit.
+- Graine aléatoire fixée à 42 partout.
+- Le jeu de test (30 %) ne sert jamais à l'entraînement ni à la sélection du modèle.
+- Aucune donnée personnelle réelle envoyée aux API.

@@ -1,0 +1,21 @@
+# Dépendances du projet. Les versions seront figées avec `pip freeze` une fois
+# l'environnement stabilisé (le sujet demande des versions figées au rendu).
+numpy
+pandas
+scikit-learn
+xgboost
+lightgbm
+imbalanced-learn
+shap
+lime
+alibi
+dice-ml
+ucimlrepo
+matplotlib
+seaborn
+scipy
+streamlit
+plotly
+openai
+python-dotenv
+jupyter
