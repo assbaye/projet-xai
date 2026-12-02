@@ -37,8 +37,15 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
 
 À compléter au fur et à mesure (une commande par étape, dans l'ordre du pipeline).
 
-1. Données et exploration : `notebooks/01_...`
-2. Comparaison de modèles et choix de h : `notebooks/02_...`
+1. Données et exploration (bloc 2) :
+   - `python -m src.data_prep` : découpage 70/30 stratifié (graine 42) → `data/train.csv`, `data/test.csv`
+     (non versionnés, régénérés à l'identique) et `outputs/data/split.csv` (versionné) ;
+   - `notebooks/01_donnees_preparation.ipynb` : tableau des 36 variables, exploration, prétraitement,
+     question 2.3. Explications : `docs/bloc2_donnees.md`.
+2. Comparaison de modèles (bloc 3) et choix de h (bloc 4) :
+   - `notebooks/02_modeles_foret_boosting_mlp.ipynb` : forêt aléatoire, LightGBM, MLP ;
+   - protocole commun à tous les modèles : `src/model_eval.py` (`evaluate_model`, `summary_table`) ;
+     tableau récapitulatif : `outputs/models/tableau_recapitulatif.csv`. Explications : `docs/bloc3_modeles.md`.
 3. Instances et explications XAI : `notebooks/03_...`
 4. Génération par les LLMs : à compléter
 5. Évaluation par le juge : à compléter

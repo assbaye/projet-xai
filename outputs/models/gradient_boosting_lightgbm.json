@@ -1,0 +1,92 @@
+{
+  "modele": "Gradient boosting (LightGBM)",
+  "famille": "ensemble d'arbres (boosting)",
+  "recherche": "aléatoire (30 tirages) – 30 combinaisons × 5 plis",
+  "espace": {
+    "clf__learning_rate": [
+      "0.02",
+      "0.05",
+      "0.1"
+    ],
+    "clf__n_estimators": [
+      "100",
+      "300",
+      "600"
+    ],
+    "clf__num_leaves": [
+      "7",
+      "15",
+      "31"
+    ],
+    "clf__max_depth": [
+      "-1",
+      "4",
+      "8"
+    ],
+    "clf__min_child_samples": [
+      "10",
+      "20",
+      "40"
+    ],
+    "clf__subsample": [
+      "0.8",
+      "1.0"
+    ],
+    "clf__subsample_freq": [
+      "1"
+    ],
+    "clf__colsample_bytree": [
+      "0.6",
+      "0.8",
+      "1.0"
+    ],
+    "clf__reg_lambda": [
+      "0.0",
+      "1.0",
+      "5.0"
+    ]
+  },
+  "meilleurs_parametres": {
+    "clf__subsample_freq": 1,
+    "clf__subsample": 0.8,
+    "clf__reg_lambda": 0.0,
+    "clf__num_leaves": 15,
+    "clf__n_estimators": 300,
+    "clf__min_child_samples": 10,
+    "clf__max_depth": 8,
+    "clf__learning_rate": 0.02,
+    "clf__colsample_bytree": 0.8
+  },
+  "f1_macro": 0.7237045510165867,
+  "f1_macro_std_plis": 0.013701191152677785,
+  "accuracy": 0.7658268733850129,
+  "rappel_Dropout": 0.7454728370221329,
+  "rappel_Enrolled": 0.6007194244604317,
+  "rappel_Graduate": 0.8382923673997412,
+  "precision_Dropout": 0.8487972508591065,
+  "precision_Enrolled": 0.4812680115273775,
+  "precision_Graduate": 0.8476128188358404,
+  "log_loss": 0.5743841818252104,
+  "brier_moyen": 0.1091185153084787,
+  "matrice_confusion": [
+    [
+      741,
+      160,
+      93
+    ],
+    [
+      82,
+      334,
+      140
+    ],
+    [
+      50,
+      200,
+      1296
+    ]
+  ],
+  "temps_entrainement_s": 0.5045076370239258,
+  "temps_inference_ms_par_1000": 100.38846838997932,
+  "temps_recherche_s": 23.610431700013578,
+  "interpretabilite": "faible (centaines d'arbres) ; TreeSHAP exact"
+}
