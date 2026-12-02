@@ -19,3 +19,4 @@ plotly
 openai
 python-dotenv
 jupyter
+tabulate
