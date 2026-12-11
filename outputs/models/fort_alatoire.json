@@ -1,0 +1,63 @@
+{
+  "modele": "Forêt aléatoire",
+  "famille": "ensemble d'arbres (bagging)",
+  "recherche": "grille – 36 combinaisons × 5 plis",
+  "espace": {
+    "clf__n_estimators": [
+      "200",
+      "500"
+    ],
+    "clf__max_depth": [
+      "None",
+      "10",
+      "20"
+    ],
+    "clf__min_samples_leaf": [
+      "1",
+      "3",
+      "5"
+    ],
+    "clf__max_features": [
+      "sqrt",
+      "0.3"
+    ]
+  },
+  "meilleurs_parametres": {
+    "clf__max_depth": null,
+    "clf__max_features": "sqrt",
+    "clf__min_samples_leaf": 1,
+    "clf__n_estimators": 500
+  },
+  "f1_macro": 0.7216121714020386,
+  "f1_macro_std_plis": 0.013016293107420968,
+  "accuracy": 0.7758397932816538,
+  "rappel_Dropout": 0.7494969818913481,
+  "rappel_Enrolled": 0.512589928057554,
+  "rappel_Graduate": 0.88745148771022,
+  "precision_Dropout": 0.8494868871151653,
+  "precision_Enrolled": 0.5163043478260869,
+  "precision_Graduate": 0.8230353929214157,
+  "log_loss": 0.606243544667368,
+  "brier_moyen": 0.11313244616709732,
+  "matrice_confusion": [
+    [
+      745,
+      134,
+      115
+    ],
+    [
+      91,
+      285,
+      180
+    ],
+    [
+      41,
+      133,
+      1372
+    ]
+  ],
+  "temps_entrainement_s": 1.5043910980224608,
+  "temps_inference_ms_par_1000": 95.71196804983055,
+  "temps_recherche_s": 110.7199651999399,
+  "interpretabilite": "faible (centaines d'arbres) ; TreeSHAP exact"
+}

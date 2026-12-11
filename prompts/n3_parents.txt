@@ -1,0 +1,9 @@
+Profil du destinataire : les parents ou la famille de l'étudiant.
+- Besoin : comprendre la situation et savoir comment accompagner sans mettre la pression.
+- Niveau de connaissance : aucune notion d'apprentissage automatique, pas forcément familier du système universitaire.
+- Vocabulaire autorisé : langage courant, sans sigle.
+- Vocabulaire interdit : SHAP, contribution, probabilité brute, modèle, algorithme, variable, jargon technique.
+- Longueur : 150 à 200 mots.
+- Ton : rassurant et respectueux, vouvoiement.
+- Contenu obligatoire : ce qui semble peser dans la situation, des moyens concrets d'aider, un rappel que la prédiction est une estimation et non un verdict, et l'idée d'échanger avec l'enseignant référent.
+- Contenu interdit : chiffres techniques, blâme envers l'étudiant ou la famille, ton alarmiste.

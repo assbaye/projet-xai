@@ -1,0 +1,64 @@
+{
+  "modele": "K plus proches voisins (KNN)",
+  "famille": "à base d'instances",
+  "recherche": "grille – 40 combinaisons × 5 plis",
+  "espace": {
+    "smote": [
+      "SMOTE(random_state=42)",
+      "passthrough"
+    ],
+    "clf__n_neighbors": [
+      "5",
+      "11",
+      "21",
+      "31",
+      "51"
+    ],
+    "clf__weights": [
+      "uniform",
+      "distance"
+    ],
+    "clf__p": [
+      "1",
+      "2"
+    ]
+  },
+  "meilleurs_parametres": {
+    "clf__n_neighbors": 31,
+    "clf__p": 1,
+    "clf__weights": "distance",
+    "smote": "SMOTE(random_state=42)"
+  },
+  "f1_macro": 0.6409152120957873,
+  "f1_macro_std_plis": 0.02557375871847281,
+  "accuracy": 0.6892764857881137,
+  "rappel_Dropout": 0.5603621730382293,
+  "rappel_Enrolled": 0.5503597122302158,
+  "rappel_Graduate": 0.8221216041397154,
+  "precision_Dropout": 0.8325859491778774,
+  "precision_Enrolled": 0.3849056603773585,
+  "precision_Graduate": 0.7787990196078431,
+  "log_loss": 0.8927311008626384,
+  "brier_moyen": 0.14078681526962802,
+  "matrice_confusion": [
+    [
+      557,
+      270,
+      167
+    ],
+    [
+      56,
+      306,
+      194
+    ],
+    [
+      56,
+      219,
+      1271
+    ]
+  ],
+  "temps_entrainement_s": 0.03452367782592773,
+  "temps_inference_ms_par_1000": 137.65153650781596,
+  "temps_recherche_s": 5.811460143999739,
+  "interpretabilite": "moyenne (voisins comme exemples) ; pas d'importance globale native"
+}

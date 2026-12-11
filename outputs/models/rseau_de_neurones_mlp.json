@@ -1,0 +1,58 @@
+{
+  "modele": "Réseau de neurones (MLP)",
+  "famille": "réseau de neurones",
+  "recherche": "grille – 18 combinaisons × 5 plis",
+  "espace": {
+    "clf__hidden_layer_sizes": [
+      "(32,)",
+      "(64,)",
+      "(64, 32)"
+    ],
+    "clf__alpha": [
+      "0.0001",
+      "0.001",
+      "0.01"
+    ],
+    "clf__learning_rate_init": [
+      "0.001",
+      "0.01"
+    ]
+  },
+  "meilleurs_parametres": {
+    "clf__alpha": 0.01,
+    "clf__hidden_layer_sizes": "(32,)",
+    "clf__learning_rate_init": 0.001
+  },
+  "f1_macro": 0.7011160302902985,
+  "f1_macro_std_plis": 0.013535332022972423,
+  "accuracy": 0.7422480620155039,
+  "rappel_Dropout": 0.7303822937625755,
+  "rappel_Enrolled": 0.5863309352517986,
+  "rappel_Graduate": 0.8059508408796895,
+  "precision_Dropout": 0.8335246842709529,
+  "precision_Enrolled": 0.4381720430107527,
+  "precision_Graduate": 0.8413234301147873,
+  "log_loss": 0.6250088067975611,
+  "brier_moyen": 0.11987444058157228,
+  "matrice_confusion": [
+    [
+      726,
+      176,
+      92
+    ],
+    [
+      87,
+      326,
+      143
+    ],
+    [
+      58,
+      242,
+      1246
+    ]
+  ],
+  "temps_entrainement_s": 0.42705597877502444,
+  "temps_inference_ms_par_1000": 18.155081943640106,
+  "temps_recherche_s": 13.615524800028652,
+  "interpretabilite": "très faible (poids non lisibles) ; KernelSHAP approché"
+}

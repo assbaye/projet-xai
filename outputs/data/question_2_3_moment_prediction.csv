@@ -1,0 +1,4 @@
+,nb variables,f1_macro,accuracy,rappel_Dropout,rappel_Enrolled,rappel_Graduate
+à l'inscription,24.0,0.574,0.606,0.598,0.516,0.643
+fin du S1,30.0,0.667,0.71,0.691,0.548,0.779
+fin du S2 (toutes),36.0,0.704,0.745,0.734,0.595,0.805

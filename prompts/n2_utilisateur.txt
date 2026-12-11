@@ -1,0 +1,19 @@
+<modele>
+{modele}
+</modele>
+
+<instance>
+{instance}
+</instance>
+
+<prediction>
+{prediction}
+</prediction>
+
+{xai}
+
+<theorie_domaine>
+{theorie}
+</theorie_domaine>
+
+Explique cette prédiction.
