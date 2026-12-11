@@ -1,0 +1,28 @@
+{
+  "modele": "Gradient boosting (LightGBM)",
+  "hyperparametres": {
+    "learning_rate": 0.02,
+    "n_estimators": 300,
+    "num_leaves": 15,
+    "max_depth": 8,
+    "min_child_samples": 10,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 0.0
+  },
+  "class_weight": "balanced",
+  "random_state": 42,
+  "mesures_test": {
+    "f1_macro": 0.7193,
+    "accuracy": 0.756,
+    "log_loss": 0.5804,
+    "brier_moyen": 0.1111,
+    "rappel_Dropout": 0.7143,
+    "precision_Dropout": 0.8402,
+    "rappel_Enrolled": 0.6597,
+    "precision_Enrolled": 0.4659,
+    "rappel_Graduate": 0.8175,
+    "precision_Graduate": 0.8631
+  }
+}
