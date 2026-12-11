@@ -1,0 +1,64 @@
+{
+  "modele": "Arbre de décision",
+  "famille": "arbre",
+  "recherche": "grille – 70 combinaisons × 5 plis",
+  "espace": {
+    "clf__criterion": [
+      "gini",
+      "entropy"
+    ],
+    "clf__max_depth": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "8",
+      "10",
+      "None"
+    ],
+    "clf__min_samples_leaf": [
+      "1",
+      "5",
+      "10",
+      "20",
+      "50"
+    ]
+  },
+  "meilleurs_parametres": {
+    "clf__criterion": "entropy",
+    "clf__max_depth": 8,
+    "clf__min_samples_leaf": 50
+  },
+  "f1_macro": 0.6691416033602362,
+  "f1_macro_std_plis": 0.009101655199772109,
+  "accuracy": 0.7044573643410853,
+  "rappel_Dropout": 0.6680080482897385,
+  "rappel_Enrolled": 0.5989208633093526,
+  "rappel_Graduate": 0.7658473479948253,
+  "precision_Dropout": 0.8545688545688546,
+  "precision_Enrolled": 0.38188073394495414,
+  "precision_Graduate": 0.8182446440912232,
+  "log_loss": 1.0459556296818817,
+  "brier_moyen": 0.13871599440974178,
+  "matrice_confusion": [
+    [
+      664,
+      211,
+      119
+    ],
+    [
+      79,
+      333,
+      144
+    ],
+    [
+      34,
+      328,
+      1184
+    ]
+  ],
+  "temps_entrainement_s": 0.039827489852905275,
+  "temps_inference_ms_par_1000": 20.48405257922426,
+  "temps_recherche_s": 6.347344099000111,
+  "interpretabilite": "élevée si peu profond (règles lisibles) ; TreeSHAP exact"
+}

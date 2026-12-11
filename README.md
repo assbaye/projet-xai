@@ -44,6 +44,7 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
      question 2.3. Explications : `docs/bloc2_donnees.md`.
 2. Comparaison de modèles (bloc 3) et choix de h (bloc 4) :
    - `notebooks/02_modeles_foret_boosting_mlp.ipynb` : forêt aléatoire, LightGBM, MLP ;
+   - `notebooks/02_modeles_arbre_logreg_knn_svm.ipynb` : arbre de décision, régression logistique, KNN, SVM ;
    - protocole commun à tous les modèles : `src/model_eval.py` (`evaluate_model`, `summary_table`) ;
      tableau récapitulatif : `outputs/models/tableau_recapitulatif.csv`. Explications : `docs/bloc3_modeles.md`.
 3. Instances et explications XAI : `notebooks/03_...`
