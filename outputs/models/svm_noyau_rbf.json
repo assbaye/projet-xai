@@ -1,0 +1,56 @@
+{
+  "modele": "SVM (noyau RBF)",
+  "famille": "à noyau (marge maximale)",
+  "recherche": "grille – 20 combinaisons × 5 plis",
+  "espace": {
+    "clf__estimator__C": [
+      "0.1",
+      "0.3",
+      "1",
+      "3",
+      "10"
+    ],
+    "clf__estimator__gamma": [
+      "scale",
+      "0.003",
+      "0.01",
+      "0.03"
+    ]
+  },
+  "meilleurs_parametres": {
+    "clf__estimator__C": 3,
+    "clf__estimator__gamma": 0.01
+  },
+  "f1_macro": 0.7155500213581609,
+  "f1_macro_std_plis": 0.01635336324996265,
+  "accuracy": 0.7709948320413437,
+  "rappel_Dropout": 0.7494969818913481,
+  "rappel_Enrolled": 0.5071942446043165,
+  "rappel_Graduate": 0.8796895213454075,
+  "precision_Dropout": 0.8408577878103838,
+  "precision_Enrolled": 0.49214659685863876,
+  "precision_Graduate": 0.8307880268784361,
+  "log_loss": 0.6168540829242054,
+  "brier_moyen": 0.11216117458940185,
+  "matrice_confusion": [
+    [
+      745,
+      152,
+      97
+    ],
+    [
+      94,
+      282,
+      180
+    ],
+    [
+      47,
+      139,
+      1360
+    ]
+  ],
+  "temps_entrainement_s": 1.7201522827148437,
+  "temps_inference_ms_par_1000": 216.18843386647623,
+  "temps_recherche_s": 57.68250338400003,
+  "interpretabilite": "faible (frontière dans un espace implicite) ; KernelSHAP approché"
+}

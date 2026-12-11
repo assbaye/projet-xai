@@ -1,0 +1,55 @@
+{
+  "modele": "Régression logistique",
+  "famille": "linéaire",
+  "recherche": "grille – 12 combinaisons × 5 plis",
+  "espace": {
+    "clf__C": [
+      "0.001",
+      "0.01",
+      "0.1",
+      "1",
+      "10",
+      "100"
+    ],
+    "clf__l1_ratio": [
+      "0.0",
+      "1.0"
+    ]
+  },
+  "meilleurs_parametres": {
+    "clf__C": 0.1,
+    "clf__l1_ratio": 1.0
+  },
+  "f1_macro": 0.7136975681672654,
+  "f1_macro_std_plis": 0.013279862922664443,
+  "accuracy": 0.7522609819121447,
+  "rappel_Dropout": 0.7313883299798792,
+  "rappel_Enrolled": 0.6223021582733813,
+  "rappel_Graduate": 0.8124191461836999,
+  "precision_Dropout": 0.8404624277456647,
+  "precision_Enrolled": 0.4576719576719577,
+  "precision_Graduate": 0.8515254237288136,
+  "log_loss": 0.6249720355750105,
+  "brier_moyen": 0.11844970386290349,
+  "matrice_confusion": [
+    [
+      727,
+      183,
+      84
+    ],
+    [
+      75,
+      346,
+      135
+    ],
+    [
+      63,
+      227,
+      1256
+    ]
+  ],
+  "temps_entrainement_s": 3.6466643810272217,
+  "temps_inference_ms_par_1000": 24.478333865025245,
+  "temps_recherche_s": 83.63200024600019,
+  "interpretabilite": "élevée (coefficients signés par classe)"
+}
