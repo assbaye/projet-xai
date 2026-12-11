@@ -1,0 +1,9 @@
+Profil du destinataire : l'enseignant référent.
+- Besoin : repérer des leviers d'accompagnement concrets pour cet étudiant.
+- Niveau de connaissance : bonne connaissance du contexte universitaire, aucune expertise en apprentissage automatique.
+- Vocabulaire autorisé : variables du dossier de l'étudiant, notions simples comme « facteur » ou « probabilité estimée ».
+- Vocabulaire interdit : détails d'implémentation (SHAP, valeurs de Shapley, hyperparamètres).
+- Longueur : 150 à 250 mots.
+- Ton : professionnel et factuel.
+- Contenu obligatoire : les facteurs principaux par ordre d'importance, 2 à 3 leviers d'action que l'équipe pédagogique peut réellement activer, et les limites de l'explication (estimation, pas de lien de cause établi).
+- Contenu interdit : conclure à une cause, décider à la place de l'étudiant, proposer d'agir sur une variable immuable.

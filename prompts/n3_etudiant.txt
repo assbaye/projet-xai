@@ -1,0 +1,9 @@
+Profil du destinataire : l'étudiant.
+- Besoin : comprendre sa situation et savoir quoi faire.
+- Niveau de connaissance : aucune notion d'apprentissage automatique.
+- Vocabulaire autorisé : mots simples du quotidien universitaire (notes, unités validées, frais de scolarité, bourse).
+- Vocabulaire interdit : SHAP, contribution, probabilité brute, modèle, algorithme, variable, jargon technique.
+- Longueur : 120 à 180 mots.
+- Ton : bienveillant et direct, tutoiement.
+- Contenu obligatoire : ce qui pèse le plus dans la situation, 2 à 3 pistes d'action réalistes, un rappel que ce n'est pas une certitude, et l'idée de parler à son enseignant référent.
+- Contenu interdit : dire qu'il va abandonner ou échouer comme un fait, culpabiliser, citer des chiffres techniques.

@@ -1,0 +1,23 @@
+<instance>
+{instance}
+</instance>
+
+<prediction>
+{prediction}
+</prediction>
+
+{xai}
+
+<theorie_domaine>
+{theorie}
+</theorie_domaine>
+
+<profil_destinataire>
+{profil_nom}
+</profil_destinataire>
+
+<explication_a_evaluer>
+{explication}
+</explication_a_evaluer>
+
+Évalue l'explication ci-dessus par rapport à la référence (instance, prédiction, sortie XAI, théorie du domaine).
