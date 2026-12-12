@@ -1,4 +1,15 @@
 <explication_xai instance="E11">
+<shap classe_expliquee="Graduate">
+1. UE validées au S2 = 6 : pousse vers Graduate (contribution +0.948)
+2. Boursier = oui : pousse vers Graduate (contribution +0.385)
+3. UE validées au S1 = 5 : pousse vers Graduate (contribution +0.142)
+4. Filière suivie = Design de la communication : éloigne de Graduate (contribution -0.108)
+5. Croissance du PIB (%) l'année d'inscription = -4.06 : éloigne de Graduate (contribution -0.095)
+6. Nombre d'évaluations passées au S1 = 7 : pousse vers Graduate (contribution +0.092)
+7. Note du diplôme précédent (sur 200) = 150 : pousse vers Graduate (contribution +0.083)
+Autres variables : contribution totale +0.319
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.98" couverture="0.04">
 SI UE validées au S2 > 5.00 ET Boursier = oui ET Note du diplôme précédent (sur 200) > 140.00 ALORS Graduate
 </anchors>

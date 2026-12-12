@@ -1,4 +1,15 @@
 <explication_xai instance="E12">
+<shap classe_expliquee="Graduate">
+1. UE validées au S2 = 6 : pousse vers Graduate (contribution +0.889)
+2. Boursier = oui : pousse vers Graduate (contribution +0.386)
+3. UE validées au S1 = 6 : pousse vers Graduate (contribution +0.361)
+4. Note d'admission (sur 200) = 160 : pousse vers Graduate (contribution +0.202)
+5. Moyenne au S1 (sur 20) = 15.3333 : pousse vers Graduate (contribution +0.168)
+6. Croissance du PIB (%) l'année d'inscription = -4.06 : éloigne de Graduate (contribution -0.114)
+7. Note du diplôme précédent (sur 200) = 160 : pousse vers Graduate (contribution +0.082)
+Autres variables : contribution totale +0.338
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.99" couverture="0.07">
 SI UE validées au S2 > 5.00 ET Moyenne au S2 (sur 20) > 13.33 ET Boursier = oui ALORS Graduate
 </anchors>

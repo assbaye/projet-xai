@@ -1,4 +1,15 @@
 <explication_xai instance="E13">
+<shap classe_expliquee="Graduate">
+1. UE validées au S2 = 6 : pousse vers Graduate (contribution +0.843)
+2. UE validées au S1 = 6 : pousse vers Graduate (contribution +0.329)
+3. Boursier = oui : pousse vers Graduate (contribution +0.302)
+4. Nombre d'évaluations passées au S1 = 6 : pousse vers Graduate (contribution +0.135)
+5. Profession de la mère = Spécialistes des activités intellectuelles et scientifiques : éloigne de Graduate (contribution -0.120)
+6. Âge à l'inscription (années) = 21 : pousse vers Graduate (contribution +0.097)
+7. Moyenne au S1 (sur 20) = 13.5 : pousse vers Graduate (contribution +0.092)
+Autres variables : contribution totale +0.016
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.97" couverture="0.04">
 SI UE validées au S2 > 5.00 ET Moyenne au S1 (sur 20) > 13.40 ET Nombre d'évaluations passées au S1 <= 6.00 ALORS Graduate
 </anchors>

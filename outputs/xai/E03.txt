@@ -1,4 +1,15 @@
 <explication_xai instance="E03">
+<shap classe_expliquee="Dropout">
+1. UE validées au S2 = 0 : pousse vers Dropout (contribution +1.334)
+2. Profession de la mère = (non renseigné) : éloigne de Dropout (contribution -0.526)
+3. Filière suivie = Équiculture : pousse vers Dropout (contribution +0.359)
+4. Âge à l'inscription (années) = 31 : pousse vers Dropout (contribution +0.346)
+5. Moyenne au S2 (sur 20) = 0 : pousse vers Dropout (contribution +0.263)
+6. UE validées au S1 = 0 : pousse vers Dropout (contribution +0.193)
+7. Profession du père = (non renseigné) : éloigne de Dropout (contribution -0.159)
+Autres variables : contribution totale +0.020
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.97" couverture="0.01">
 SI UE validées au S2 <= 2.00 ET Niveau de diplôme de la mère = Inconnu ALORS Dropout
 </anchors>

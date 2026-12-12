@@ -1,4 +1,15 @@
 <explication_xai instance="E07">
+<shap classe_expliquee="Enrolled">
+1. Nombre d'évaluations passées au S2 = 11 : pousse vers Enrolled (contribution +0.215)
+2. Taux de chômage national (%) l'année d'inscription = 16.2 : éloigne de Enrolled (contribution -0.196)
+3. UE validées au S2 = 5 : pousse vers Enrolled (contribution +0.189)
+4. Nombre d'évaluations passées au S1 = 12 : pousse vers Enrolled (contribution +0.132)
+5. Profession de la mère = Spécialistes des activités intellectuelles et scientifiques : pousse vers Enrolled (contribution +0.116)
+6. Niveau de diplôme de la mère = Supérieur – licence : pousse vers Enrolled (contribution +0.115)
+7. UE validées au S1 = 4 : pousse vers Enrolled (contribution +0.114)
+Autres variables : contribution totale +0.524
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.69" couverture="0.06">
 SI UE validées au S1 <= 5.00 ET Nombre d'évaluations passées au S2 > 8.00 ET Âge à l'inscription (années) <= 20.00 ET 2.00 < UE validées au S2 <= 5.00 ALORS Enrolled
 </anchors>

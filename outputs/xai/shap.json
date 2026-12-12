@@ -1,0 +1,794 @@
+{
+ "E01": {
+  "classe_expliquee": "Dropout",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 0,
+    "contribution": 1.0866
+   },
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 0,
+    "contribution": 1.0328
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 0,
+    "contribution": 0.3281
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 29,
+    "contribution": 0.289
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 0,
+    "contribution": 0.1938
+   },
+   {
+    "variable": "Unemployment_rate",
+    "valeur": 13.9,
+    "contribution": 0.0704
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_enrolled",
+    "valeur": 6,
+    "contribution": 0.0696
+   }
+  ],
+  "autres": -0.059,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4021,
+  "score_brut": 1.6093
+ },
+ "E02": {
+  "classe_expliquee": "Dropout",
+  "top": [
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 0,
+    "contribution": 0.3225
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 3,
+    "contribution": 0.199
+   },
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": -0.1826
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_enrolled",
+    "valeur": 5,
+    "contribution": -0.1544
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 18,
+    "contribution": -0.1315
+   },
+   {
+    "variable": "Application_order",
+    "valeur": 4,
+    "contribution": 0.1173
+   },
+   {
+    "variable": "Fathers_qualification",
+    "valeur": 36,
+    "contribution": 0.1105
+   }
+  ],
+  "autres": 0.0977,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4021,
+  "score_brut": -1.0236
+ },
+ "E03": {
+  "classe_expliquee": "Dropout",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 0,
+    "contribution": 1.3339
+   },
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 99,
+    "contribution": -0.5264
+   },
+   {
+    "variable": "Course",
+    "valeur": 9130,
+    "contribution": 0.3587
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 31,
+    "contribution": 0.3461
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 0,
+    "contribution": 0.2633
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 0,
+    "contribution": 0.1934
+   },
+   {
+    "variable": "Fathers_occupation",
+    "valeur": 99,
+    "contribution": -0.1589
+   }
+  ],
+  "autres": 0.02,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4021,
+  "score_brut": 0.4279
+ },
+ "E04": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 4,
+    "contribution": 0.2462
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 9,
+    "contribution": 0.2163
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 10,
+    "contribution": 0.1351
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 2,
+    "contribution": 0.1275
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 11,
+    "contribution": 0.1181
+   },
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.0991
+   },
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 9,
+    "contribution": 0.0908
+   }
+  ],
+  "autres": 0.324,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4473,
+  "score_brut": -0.0903
+ },
+ "E05": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 6,
+    "contribution": -0.2781
+   },
+   {
+    "variable": "Course",
+    "valeur": 9254,
+    "contribution": -0.2686
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 4,
+    "contribution": 0.2483
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 24,
+    "contribution": 0.0989
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 4,
+    "contribution": 0.093
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 9,
+    "contribution": 0.088
+   },
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.0761
+   }
+  ],
+  "autres": 0.1037,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4473,
+  "score_brut": -1.2862
+ },
+ "E06": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 2,
+    "contribution": 0.2713
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 8,
+    "contribution": 0.1992
+   },
+   {
+    "variable": "Application_mode",
+    "valeur": 43,
+    "contribution": 0.1427
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 3,
+    "contribution": 0.1416
+   },
+   {
+    "variable": "Curricular_units_1st_sem_grade",
+    "valeur": 11,
+    "contribution": 0.1096
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 11.3333,
+    "contribution": 0.1072
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 20,
+    "contribution": 0.0983
+   }
+  ],
+  "autres": 0.2294,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4473,
+  "score_brut": -0.1479
+ },
+ "E07": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 11,
+    "contribution": 0.2153
+   },
+   {
+    "variable": "Unemployment_rate",
+    "valeur": 16.2,
+    "contribution": -0.1958
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 5,
+    "contribution": 0.1893
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 12,
+    "contribution": 0.1324
+   },
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 2,
+    "contribution": 0.1156
+   },
+   {
+    "variable": "Mothers_qualification",
+    "valeur": 3,
+    "contribution": 0.1145
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 4,
+    "contribution": 0.1139
+   }
+  ],
+  "autres": 0.524,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4473,
+  "score_brut": -0.2381
+ },
+ "E08": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 4,
+    "contribution": 0.2987
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 3,
+    "contribution": 0.2011
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 9,
+    "contribution": 0.1838
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": -0.1135
+   },
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 9,
+    "contribution": 0.0882
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 12.625,
+    "contribution": 0.0854
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 20,
+    "contribution": 0.0801
+   }
+  ],
+  "autres": 0.3947,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4473,
+  "score_brut": -0.2289
+ },
+ "E09": {
+  "classe_expliquee": "Graduate",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.9705
+   },
+   {
+    "variable": "Course",
+    "valeur": 9238,
+    "contribution": 0.9155
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": 0.3406
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 10.8333,
+    "contribution": -0.2047
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 5,
+    "contribution": 0.1563
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 9,
+    "contribution": -0.1175
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 19,
+    "contribution": 0.0899
+   }
+  ],
+  "autres": 0.1739,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.266,
+  "score_brut": 1.0584
+ },
+ "E10": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 0,
+    "contribution": -0.451
+   },
+   {
+    "variable": "Unemployment_rate",
+    "valeur": 7.6,
+    "contribution": 0.1747
+   },
+   {
+    "variable": "Course",
+    "valeur": 171,
+    "contribution": 0.1386
+   },
+   {
+    "variable": "Fathers_occupation",
+    "valeur": 2,
+    "contribution": 0.136
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 18,
+    "contribution": 0.1347
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 0,
+    "contribution": -0.1138
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 0,
+    "contribution": -0.1128
+   }
+  ],
+  "autres": 0.8542,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4473,
+  "score_brut": -0.6867
+ },
+ "E11": {
+  "classe_expliquee": "Graduate",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.9475
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": 0.3854
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 5,
+    "contribution": 0.1421
+   },
+   {
+    "variable": "Course",
+    "valeur": 9070,
+    "contribution": -0.1078
+   },
+   {
+    "variable": "GDP",
+    "valeur": -4.06,
+    "contribution": -0.0947
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 7,
+    "contribution": 0.0921
+   },
+   {
+    "variable": "Previous_qualification_grade",
+    "valeur": 150,
+    "contribution": 0.0828
+   }
+  ],
+  "autres": 0.3186,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.266,
+  "score_brut": 0.4999
+ },
+ "E12": {
+  "classe_expliquee": "Graduate",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.8886
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": 0.3857
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 6,
+    "contribution": 0.3608
+   },
+   {
+    "variable": "Admission_grade",
+    "valeur": 160,
+    "contribution": 0.2016
+   },
+   {
+    "variable": "Curricular_units_1st_sem_grade",
+    "valeur": 15.3333,
+    "contribution": 0.1678
+   },
+   {
+    "variable": "GDP",
+    "valeur": -4.06,
+    "contribution": -0.1136
+   },
+   {
+    "variable": "Previous_qualification_grade",
+    "valeur": 160,
+    "contribution": 0.0823
+   }
+  ],
+  "autres": 0.3376,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.266,
+  "score_brut": 1.0449
+ },
+ "E13": {
+  "classe_expliquee": "Graduate",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.843
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 6,
+    "contribution": 0.3293
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": 0.3021
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 6,
+    "contribution": 0.1354
+   },
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 2,
+    "contribution": -0.1204
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 21,
+    "contribution": 0.0966
+   },
+   {
+    "variable": "Curricular_units_1st_sem_grade",
+    "valeur": 13.5,
+    "contribution": 0.0917
+   }
+  ],
+  "autres": 0.016,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.266,
+  "score_brut": 0.4278
+ },
+ "E14": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 21,
+    "contribution": 0.333
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 4,
+    "contribution": 0.2453
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 12.25,
+    "contribution": 0.1049
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 0,
+    "contribution": 0.0982
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 26,
+    "contribution": 0.0961
+   },
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 9,
+    "contribution": 0.09
+   },
+   {
+    "variable": "Unemployment_rate",
+    "valeur": 15.5,
+    "contribution": -0.0855
+   }
+  ],
+  "autres": 0.3454,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4473,
+  "score_brut": -0.2199
+ },
+ "E15": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 9,
+    "contribution": 0.2173
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 9,
+    "contribution": -0.1785
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 11.4286,
+    "contribution": 0.1368
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 7,
+    "contribution": 0.1346
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 11,
+    "contribution": 0.1045
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 0,
+    "contribution": 0.0869
+   },
+   {
+    "variable": "Gender",
+    "valeur": 1,
+    "contribution": 0.0764
+   }
+  ],
+  "autres": 0.098,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4473,
+  "score_brut": -0.7714
+ },
+ "R01": {
+  "classe_expliquee": "Dropout",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 0,
+    "contribution": 1.2762
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 29,
+    "contribution": 0.457
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 0,
+    "contribution": 0.2603
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 0,
+    "contribution": 0.254
+   },
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 0,
+    "contribution": 0.1906
+   },
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": -0.1367
+   },
+   {
+    "variable": "Fathers_qualification",
+    "valeur": 34,
+    "contribution": 0.1158
+   }
+  ],
+  "autres": 0.1037,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4021,
+  "score_brut": 1.1187
+ },
+ "R02": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 10,
+    "contribution": 0.2273
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 12.1667,
+    "contribution": 0.1479
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.1059
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 12,
+    "contribution": 0.1013
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 37,
+    "contribution": -0.0897
+   },
+   {
+    "variable": "Admission_grade",
+    "valeur": 100,
+    "contribution": 0.0896
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 0,
+    "contribution": 0.0841
+   }
+  ],
+  "autres": 0.1015,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.4473,
+  "score_brut": -0.6794
+ },
+ "R03": {
+  "classe_expliquee": "Graduate",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.893
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": 0.3877
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 6,
+    "contribution": 0.3576
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 6,
+    "contribution": 0.1256
+   },
+   {
+    "variable": "Course",
+    "valeur": 9773,
+    "contribution": -0.1226
+   },
+   {
+    "variable": "GDP",
+    "valeur": -4.06,
+    "contribution": -0.1055
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 12.1429,
+    "contribution": -0.0826
+   }
+  ],
+  "autres": 0.2513,
+  "unite": "score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité",
+  "base": -1.266,
+  "score_brut": 0.4386
+ }
+}

@@ -50,6 +50,9 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
 3. Instances et explications XAI (blocs 4 et 5) :
    - `notebooks/06_anchors.ipynb` : règles Anchors (au plus 5 conditions) → `outputs/xai/anchors.json`,
      puis réécriture de `outputs/xai/<id>.txt`. Outils : `src/anchors_utils.py`. Explications : `docs/bloc5_anchors.md`.
+   - `python -m src.attribution` : SHAP (TreeSHAP exact, transmis aux LLMs) → `outputs/xai/shap.json`, et LIME
+     pour comparaison (non transmis) → `outputs/xai/lime_analyse.json`, puis réécriture de `outputs/xai/<id>.txt`.
+     Explications : `docs/bloc5_shap_lime.md`.
 4. Théorie du domaine (bloc 6) : `prompts/theorie_domaine.txt`, injectée dans N2, N3 et le juge par
    `src/prompts.py` ; vérifiée sur les données par `notebooks/07_theorie_domaine.ipynb`.
    Explications : `docs/bloc6_theorie_domaine.md`.

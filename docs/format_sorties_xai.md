@@ -13,6 +13,11 @@ Les 7 variables les plus importantes, triées par valeur absolue décroissante.
          "top": [{"variable": "Curricular_units_2nd_sem_approved", "valeur": 0, "contribution": 0.412}]}}
 ```
 `contribution` est positive si la variable pousse vers la classe expliquée (celle prédite par h).
+Champs optionnels : `autres` (somme des contributions des variables hors top 7, imprimée en
+« Autres variables : contribution totale ») et `unite` (imprimée telle quelle sous la liste).
+`shap.json` ajoute `base` et `score_brut` (contrôle d'additivité, non imprimés).
+LIME est écrit dans `lime_analyse.json` et non `lime.json` : il n'est pas transmis aux LLMs
+(voir `docs/bloc5_shap_lime.md`).
 
 ## anchors.json (Djiby)
 ```json

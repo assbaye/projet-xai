@@ -50,6 +50,11 @@ def _bloc_contributions(nom: str, d: dict, mot: str) -> str:
         c = float(e["contribution"])
         sens = f"pousse vers {cible}" if c > 0 else f"éloigne de {cible}"
         lignes.append(f"{i}. {label(e['variable'])} = {_val(e['variable'], e['valeur'])} : {sens} ({mot} {c:+.3f})")
+    if "autres" in d:
+        total = "totale" if mot == "contribution" else "total"
+        lignes.append(f"Autres variables : {mot} {total} {float(d['autres']):+.3f}")
+    if d.get("unite"):
+        lignes.append(f"Unité : {d['unite']}")
     return f'<{nom} classe_expliquee="{cible}">\n' + "\n".join(lignes) + f"\n</{nom}>"
 
 

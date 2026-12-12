@@ -1,4 +1,15 @@
 <explication_xai instance="E02">
+<shap classe_expliquee="Dropout">
+1. Profession de la mère = Étudiant : pousse vers Dropout (contribution +0.323)
+2. UE validées au S1 = 3 : pousse vers Dropout (contribution +0.199)
+3. Frais de scolarité à jour = oui : éloigne de Dropout (contribution -0.183)
+4. UE inscrites au S2 = 5 : éloigne de Dropout (contribution -0.154)
+5. Âge à l'inscription (années) = 18 : éloigne de Dropout (contribution -0.132)
+6. Rang du vœu (0 = premier choix, 9 = dernier) = 4 : pousse vers Dropout (contribution +0.117)
+7. Niveau de diplôme du père = Sait lire sans avoir la 4e année : pousse vers Dropout (contribution +0.111)
+Autres variables : contribution totale +0.098
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.96" couverture="0.01">
 SI UE validées au S2 <= 5.00 ET Profession de la mère = Étudiant ET UE validées au S1 <= 3.00 ET Nombre d'évaluations passées au S2 > 8.00 ET Moyenne au S1 (sur 20) <= 12.33 ALORS Dropout
 </anchors>

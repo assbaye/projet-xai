@@ -1,4 +1,15 @@
 <explication_xai instance="R02">
+<shap classe_expliquee="Enrolled">
+1. Nombre d'évaluations passées au S2 = 10 : pousse vers Enrolled (contribution +0.227)
+2. Moyenne au S2 (sur 20) = 12.1667 : pousse vers Enrolled (contribution +0.148)
+3. UE validées au S2 = 6 : pousse vers Enrolled (contribution +0.106)
+4. Nombre d'évaluations passées au S1 = 12 : pousse vers Enrolled (contribution +0.101)
+5. Âge à l'inscription (années) = 37 : éloigne de Enrolled (contribution -0.090)
+6. Note d'admission (sur 200) = 100 : pousse vers Enrolled (contribution +0.090)
+7. Boursier = non : pousse vers Enrolled (contribution +0.084)
+Autres variables : contribution totale +0.102
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.64" couverture="0.08">
 SI Nombre d'évaluations passées au S1 > 8.00 ET Nombre d'évaluations passées au S2 > 8.00 ET 2.00 < UE validées au S2 <= 6.00 ET Moyenne au S1 (sur 20) <= 12.33 ALORS Enrolled
 </anchors>

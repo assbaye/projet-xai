@@ -1,4 +1,15 @@
 <explication_xai instance="E10">
+<shap classe_expliquee="Enrolled">
+1. Nombre d'évaluations passées au S2 = 0 : éloigne de Enrolled (contribution -0.451)
+2. Taux de chômage national (%) l'année d'inscription = 7.6 : pousse vers Enrolled (contribution +0.175)
+3. Filière suivie = Animation et design multimédia : pousse vers Enrolled (contribution +0.139)
+4. Profession du père = Spécialistes des activités intellectuelles et scientifiques : pousse vers Enrolled (contribution +0.136)
+5. Âge à l'inscription (années) = 18 : pousse vers Enrolled (contribution +0.135)
+6. UE validées au S2 = 0 : éloigne de Enrolled (contribution -0.114)
+7. Nombre d'évaluations passées au S1 = 0 : éloigne de Enrolled (contribution -0.113)
+Autres variables : contribution totale +0.854
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.53" couverture="0.00">
 SI UE validées au S1 <= 3.00 ET Niveau de diplôme du père = Supérieur – bachelor ET Moyenne au S2 (sur 20) <= 12.20 ET Profession de la mère = Techniciens et professions intermédiaires ET Taux de chômage national (%) l'année d'inscription <= 9.40 ALORS Enrolled
 </anchors>

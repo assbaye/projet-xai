@@ -1,0 +1,776 @@
+{
+ "E01": {
+  "classe_expliquee": "Dropout",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 0,
+    "contribution": 0.4428
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 0,
+    "contribution": 0.3611
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 29,
+    "contribution": 0.098
+   },
+   {
+    "variable": "Debtor",
+    "valeur": 0,
+    "contribution": -0.0837
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 0,
+    "contribution": 0.0821
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_credited",
+    "valeur": 0,
+    "contribution": -0.0605
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 6,
+    "contribution": 0.058
+   }
+  ],
+  "autres": -0.0826,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.744
+ },
+ "E02": {
+  "classe_expliquee": "Dropout",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": -0.4519
+   },
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 0,
+    "contribution": 0.2261
+   },
+   {
+    "variable": "Debtor",
+    "valeur": 0,
+    "contribution": -0.0924
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 3,
+    "contribution": 0.0814
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_enrolled",
+    "valeur": 5,
+    "contribution": -0.0718
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_credited",
+    "valeur": 0,
+    "contribution": -0.0668
+   },
+   {
+    "variable": "Curricular_units_1st_sem_credited",
+    "valeur": 0,
+    "contribution": -0.0593
+   }
+  ],
+  "autres": -0.0075,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.383
+ },
+ "E03": {
+  "classe_expliquee": "Dropout",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": -0.4416
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 0,
+    "contribution": 0.3721
+   },
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 99,
+    "contribution": -0.1193
+   },
+   {
+    "variable": "Course",
+    "valeur": 9130,
+    "contribution": 0.1107
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 31,
+    "contribution": 0.0875
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 0,
+    "contribution": 0.0808
+   },
+   {
+    "variable": "Debtor",
+    "valeur": 0,
+    "contribution": -0.0758
+   }
+  ],
+  "autres": -0.0239,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.768
+ },
+ "E04": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.1958
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 4,
+    "contribution": 0.1217
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 0,
+    "contribution": 0.0691
+   },
+   {
+    "variable": "Course",
+    "valeur": 9130,
+    "contribution": -0.0664
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 10,
+    "contribution": 0.0554
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 9,
+    "contribution": 0.0549
+   },
+   {
+    "variable": "Unemployment_rate",
+    "valeur": 9.4,
+    "contribution": 0.0489
+   }
+  ],
+  "autres": 0.2461,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.31
+ },
+ "E05": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.1896
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 6,
+    "contribution": -0.1352
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 4,
+    "contribution": 0.1089
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 0,
+    "contribution": 0.0697
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 9,
+    "contribution": 0.0511
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_credited",
+    "valeur": 0,
+    "contribution": 0.0447
+   },
+   {
+    "variable": "Course",
+    "valeur": 9254,
+    "contribution": -0.0429
+   }
+  ],
+  "autres": 0.185,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.396
+ },
+ "E06": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.1944
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": -0.0656
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 3,
+    "contribution": 0.0473
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 8,
+    "contribution": 0.0446
+   },
+   {
+    "variable": "Curricular_units_1st_sem_grade",
+    "valeur": 11,
+    "contribution": 0.0434
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_credited",
+    "valeur": 0,
+    "contribution": 0.0434
+   },
+   {
+    "variable": "Application_mode",
+    "valeur": 43,
+    "contribution": 0.0409
+   }
+  ],
+  "autres": 0.1199,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.213
+ },
+ "E07": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.1976
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 5,
+    "contribution": 0.1223
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 11,
+    "contribution": 0.0667
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_credited",
+    "valeur": 0,
+    "contribution": 0.0612
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 0,
+    "contribution": 0.0585
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 12,
+    "contribution": 0.0411
+   },
+   {
+    "variable": "Curricular_units_1st_sem_credited",
+    "valeur": 0,
+    "contribution": 0.0361
+   }
+  ],
+  "autres": 0.0861,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.31
+ },
+ "E08": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.2044
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 4,
+    "contribution": 0.1214
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 9,
+    "contribution": 0.0648
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": -0.0648
+   },
+   {
+    "variable": "Application_mode",
+    "valeur": 16,
+    "contribution": 0.0513
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_credited",
+    "valeur": 0,
+    "contribution": 0.0421
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 3,
+    "contribution": 0.034
+   }
+  ],
+  "autres": 0.1753,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.283
+ },
+ "E09": {
+  "classe_expliquee": "Graduate",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.2471
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.2283
+   },
+   {
+    "variable": "Course",
+    "valeur": 9238,
+    "contribution": 0.1357
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": 0.0893
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 6,
+    "contribution": 0.0653
+   },
+   {
+    "variable": "Debtor",
+    "valeur": 0,
+    "contribution": 0.0537
+   },
+   {
+    "variable": "Educational_special_needs",
+    "valeur": 0,
+    "contribution": -0.0453
+   }
+  ],
+  "autres": 0.0771,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.287
+ },
+ "E10": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.1935
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 0,
+    "contribution": -0.127
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 0,
+    "contribution": 0.0613
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 0,
+    "contribution": 0.048
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_credited",
+    "valeur": 0,
+    "contribution": 0.0464
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 0,
+    "contribution": -0.0454
+   },
+   {
+    "variable": "Curricular_units_1st_sem_grade",
+    "valeur": 0,
+    "contribution": 0.0348
+   }
+  ],
+  "autres": 0.1563,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.314
+ },
+ "E11": {
+  "classe_expliquee": "Graduate",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.2722
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.2301
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": 0.0963
+   },
+   {
+    "variable": "Debtor",
+    "valeur": 0,
+    "contribution": 0.0856
+   },
+   {
+    "variable": "Educational_special_needs",
+    "valeur": 0,
+    "contribution": -0.0744
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 6,
+    "contribution": 0.0714
+   },
+   {
+    "variable": "Admission_grade",
+    "valeur": 131.1,
+    "contribution": -0.0371
+   }
+  ],
+  "autres": 0.1525,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.276
+ },
+ "E12": {
+  "classe_expliquee": "Graduate",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.2491
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.2241
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": 0.1197
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 6,
+    "contribution": 0.0821
+   },
+   {
+    "variable": "Debtor",
+    "valeur": 0,
+    "contribution": 0.0779
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "valeur": 14,
+    "contribution": 0.0759
+   },
+   {
+    "variable": "Curricular_units_1st_sem_grade",
+    "valeur": 15.3333,
+    "contribution": 0.0601
+   }
+  ],
+  "autres": 0.1139,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.299
+ },
+ "E13": {
+  "classe_expliquee": "Graduate",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.2598
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.2285
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": 0.0957
+   },
+   {
+    "variable": "Debtor",
+    "valeur": 0,
+    "contribution": 0.0862
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 6,
+    "contribution": 0.08
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 6,
+    "contribution": 0.0708
+   },
+   {
+    "variable": "Curricular_units_1st_sem_grade",
+    "valeur": 13.5,
+    "contribution": 0.059
+   }
+  ],
+  "autres": 0.0359,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.303
+ },
+ "E14": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.1985
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 4,
+    "contribution": 0.1139
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 0,
+    "contribution": 0.0728
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 21,
+    "contribution": 0.0688
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 26,
+    "contribution": -0.0577
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 17,
+    "contribution": 0.0433
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_credited",
+    "valeur": 0,
+    "contribution": 0.0386
+   }
+  ],
+  "autres": 0.1445,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.318
+ },
+ "E15": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.1801
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 7,
+    "contribution": -0.0839
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 9,
+    "contribution": 0.0596
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 0,
+    "contribution": 0.0589
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 9,
+    "contribution": -0.0578
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 33,
+    "contribution": -0.0527
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 11,
+    "contribution": 0.0523
+   }
+  ],
+  "autres": -0.0626,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.246
+ },
+ "R01": {
+  "classe_expliquee": "Dropout",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": -0.4335
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 0,
+    "contribution": 0.3607
+   },
+   {
+    "variable": "Mothers_occupation",
+    "valeur": 0,
+    "contribution": 0.1643
+   },
+   {
+    "variable": "Debtor",
+    "valeur": 0,
+    "contribution": -0.0973
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 29,
+    "contribution": 0.093
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 0,
+    "contribution": 0.089
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_credited",
+    "valeur": 0,
+    "contribution": -0.0657
+   }
+  ],
+  "autres": 0.0315,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.759
+ },
+ "R02": {
+  "classe_expliquee": "Enrolled",
+  "top": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.1955
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 7,
+    "contribution": -0.0676
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 0,
+    "contribution": 0.0647
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "valeur": 10,
+    "contribution": 0.0532
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 12,
+    "contribution": 0.0486
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": -0.0483
+   },
+   {
+    "variable": "Age_at_enrollment",
+    "valeur": 37,
+    "contribution": -0.047
+   }
+  ],
+  "autres": -0.1187,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.235
+ },
+ "R03": {
+  "classe_expliquee": "Graduate",
+  "top": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "valeur": 6,
+    "contribution": 0.2442
+   },
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "valeur": 1,
+    "contribution": 0.2439
+   },
+   {
+    "variable": "Scholarship_holder",
+    "valeur": 1,
+    "contribution": 0.0971
+   },
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "valeur": 6,
+    "contribution": 0.0901
+   },
+   {
+    "variable": "Debtor",
+    "valeur": 0,
+    "contribution": 0.0731
+   },
+   {
+    "variable": "Curricular_units_1st_sem_evaluations",
+    "valeur": 6,
+    "contribution": 0.0446
+   },
+   {
+    "variable": "International",
+    "valeur": 0,
+    "contribution": -0.0353
+   }
+  ],
+  "autres": -0.029,
+  "unite": "variation approximative de la probabilité de la classe expliquée (0.10 = environ 10 points), selon un modèle local simplifié",
+  "r2_local": 0.297
+ }
+}

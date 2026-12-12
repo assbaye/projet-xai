@@ -1,4 +1,15 @@
 <explication_xai instance="E14">
+<shap classe_expliquee="Enrolled">
+1. Nombre d'évaluations passées au S2 = 21 : pousse vers Enrolled (contribution +0.333)
+2. UE validées au S2 = 4 : pousse vers Enrolled (contribution +0.245)
+3. Moyenne au S2 (sur 20) = 12.25 : pousse vers Enrolled (contribution +0.105)
+4. Boursier = non : pousse vers Enrolled (contribution +0.098)
+5. Âge à l'inscription (années) = 26 : pousse vers Enrolled (contribution +0.096)
+6. Profession de la mère = Ouvriers non qualifiés : pousse vers Enrolled (contribution +0.090)
+7. Taux de chômage national (%) l'année d'inscription = 15.5 : éloigne de Enrolled (contribution -0.086)
+Autres variables : contribution totale +0.345
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.62" couverture="0.01">
 SI Nombre d'évaluations passées au S2 > 8.00 ET Nombre d'évaluations passées au S1 > 8.00 ET Filière suivie = Soins vétérinaires ET 2.00 < UE validées au S2 <= 5.00 ALORS Enrolled
 </anchors>

@@ -1,4 +1,15 @@
 <explication_xai instance="E09">
+<shap classe_expliquee="Graduate">
+1. UE validées au S2 = 6 : pousse vers Graduate (contribution +0.971)
+2. Filière suivie = Service social : pousse vers Graduate (contribution +0.915)
+3. Boursier = oui : pousse vers Graduate (contribution +0.341)
+4. Moyenne au S2 (sur 20) = 10.8333 : éloigne de Graduate (contribution -0.205)
+5. UE validées au S1 = 5 : pousse vers Graduate (contribution +0.156)
+6. Nombre d'évaluations passées au S1 = 9 : éloigne de Graduate (contribution -0.117)
+7. Âge à l'inscription (années) = 19 : pousse vers Graduate (contribution +0.090)
+Autres variables : contribution totale +0.174
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.97" couverture="0.05">
 SI UE validées au S2 > 5.00 ET Filière suivie = Service social ET Moyenne au S1 (sur 20) > 11.00 ALORS Graduate
 </anchors>

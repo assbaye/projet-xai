@@ -1,4 +1,15 @@
 <explication_xai instance="E04">
+<shap classe_expliquee="Enrolled">
+1. UE validées au S2 = 4 : pousse vers Enrolled (contribution +0.246)
+2. Nombre d'évaluations passées au S2 = 9 : pousse vers Enrolled (contribution +0.216)
+3. Nombre d'évaluations passées au S1 = 10 : pousse vers Enrolled (contribution +0.135)
+4. UE validées au S1 = 2 : pousse vers Enrolled (contribution +0.128)
+5. Moyenne au S2 (sur 20) = 11 : pousse vers Enrolled (contribution +0.118)
+6. Frais de scolarité à jour = oui : pousse vers Enrolled (contribution +0.099)
+7. Profession de la mère = Ouvriers non qualifiés : pousse vers Enrolled (contribution +0.091)
+Autres variables : contribution totale +0.324
+Unité : score interne du modèle (log-odds), à comparer entre variables ; ce n'est ni un pourcentage ni une probabilité
+</shap>
 <anchors precision="0.71" couverture="0.01">
 SI UE validées au S1 <= 3.00 ET Nombre d'évaluations passées au S2 > 8.00 ET Âge à l'inscription (années) <= 20.00 ET Nombre d'évaluations passées au S1 > 8.00 ET UE validées au S2 > 2.00 ALORS Enrolled
 </anchors>
