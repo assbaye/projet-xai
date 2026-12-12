@@ -1,0 +1,7 @@
+<explication_xai instance="E07">
+<contrefactuel classe_cible="Graduate">
+Pour que le modèle prédise Graduate, il faudrait changer :
+- UE validées au S1 : 4 -> 7
+- Boursier : non -> oui
+</contrefactuel>
+</explication_xai>

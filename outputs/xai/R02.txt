@@ -1,0 +1,7 @@
+<explication_xai instance="R02">
+<contrefactuel classe_cible="Graduate">
+Pour que le modèle prédise Graduate, il faudrait changer :
+- Nombre d'évaluations passées au S2 : 10 -> 28
+- Boursier : non -> oui
+</contrefactuel>
+</explication_xai>

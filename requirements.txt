@@ -20,3 +20,6 @@ openai
 python-dotenv
 jupyter
 tabulate
+dice-ml
+pandas==2.3.3
+jinja2

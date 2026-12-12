@@ -1,0 +1,9 @@
+<explication_xai instance="E12">
+<contrefactuel classe_cible="Dropout">
+Pour que le modèle prédise Dropout, il faudrait changer :
+- UE validées au S1 : 6 -> 0
+- Moyenne au S1 (sur 20) : 15.33 -> 0
+- UE validées au S2 : 6 -> 0
+- Moyenne au S2 (sur 20) : 14 -> 0
+</contrefactuel>
+</explication_xai>

@@ -1,0 +1,7 @@
+<explication_xai instance="E10">
+<contrefactuel classe_cible="Dropout">
+Pour que le modèle prédise Dropout, il faudrait changer :
+- Nombre d'évaluations passées au S2 : 0 -> 32
+- Frais de scolarité à jour : oui -> non
+</contrefactuel>
+</explication_xai>

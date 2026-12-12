@@ -1,0 +1,343 @@
+{
+ "E01": {
+  "classe_cible": "Enrolled",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.529,
+  "changements": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "avant": 0.0,
+    "apres": 6.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "avant": 0.0,
+    "apres": 10.0
+   },
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "avant": 0.0,
+    "apres": 1.0
+   }
+  ],
+  "cible_de_repli": true
+ },
+ "E02": {
+  "classe_cible": "Graduate",
+  "trouve": true,
+  "essais": 4,
+  "proba_cible": 0.579,
+  "changements": [
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "avant": 3.0,
+    "apres": 5.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "avant": 3.0,
+    "apres": 5.0
+   }
+  ]
+ },
+ "E03": {
+  "classe_cible": "Graduate",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.546,
+  "changements": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "avant": 0.0,
+    "apres": 5.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "avant": 0.0,
+    "apres": 12.7
+   }
+  ]
+ },
+ "E04": {
+  "classe_cible": "Dropout",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.89,
+  "changements": [
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "avant": 9.0,
+    "apres": 30.0
+   },
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "avant": 1.0,
+    "apres": 0.0
+   }
+  ],
+  "cible_de_repli": true
+ },
+ "E05": {
+  "classe_cible": "Graduate",
+  "trouve": true,
+  "essais": 2,
+  "proba_cible": 0.627,
+  "changements": [
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "avant": 4.0,
+    "apres": 6.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "avant": 4.0,
+    "apres": 6.0
+   }
+  ]
+ },
+ "E06": {
+  "classe_cible": "Graduate",
+  "trouve": true,
+  "essais": 3,
+  "proba_cible": 0.539,
+  "changements": [
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "avant": 3.0,
+    "apres": 6.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "avant": 2.0,
+    "apres": 6.0
+   }
+  ]
+ },
+ "E07": {
+  "classe_cible": "Graduate",
+  "trouve": true,
+  "essais": 4,
+  "proba_cible": 0.447,
+  "changements": [
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "avant": 4.0,
+    "apres": 7.0
+   },
+   {
+    "variable": "Scholarship_holder",
+    "avant": 0.0,
+    "apres": 1.0
+   }
+  ]
+ },
+ "E08": {
+  "classe_cible": "Graduate",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.566,
+  "changements": [
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "avant": 3.0,
+    "apres": 5.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "avant": 9.0,
+    "apres": 4.0
+   }
+  ]
+ },
+ "E09": {
+  "classe_cible": "Dropout",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.88,
+  "changements": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "avant": 6.0,
+    "apres": 0.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "avant": 10.83,
+    "apres": 0.0
+   }
+  ]
+ },
+ "E10": {
+  "classe_cible": "Dropout",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.717,
+  "changements": [
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "avant": 0.0,
+    "apres": 32.0
+   },
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "avant": 1.0,
+    "apres": 0.0
+   }
+  ],
+  "cible_de_repli": true
+ },
+ "E11": {
+  "classe_cible": "Dropout",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.629,
+  "changements": [
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "avant": 1.0,
+    "apres": 0.0
+   }
+  ]
+ },
+ "E12": {
+  "classe_cible": "Dropout",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.808,
+  "changements": [
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "avant": 6.0,
+    "apres": 0.0
+   },
+   {
+    "variable": "Curricular_units_1st_sem_grade",
+    "avant": 15.33,
+    "apres": 0.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "avant": 6.0,
+    "apres": 0.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "avant": 14.0,
+    "apres": 0.0
+   }
+  ]
+ },
+ "E13": {
+  "classe_cible": "Dropout",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.945,
+  "changements": [
+   {
+    "variable": "Curricular_units_1st_sem_approved",
+    "avant": 6.0,
+    "apres": 0.0
+   },
+   {
+    "variable": "Curricular_units_1st_sem_grade",
+    "avant": 13.5,
+    "apres": 0.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "avant": 6.0,
+    "apres": 0.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "avant": 12.33,
+    "apres": 0.0
+   }
+  ]
+ },
+ "E14": {
+  "classe_cible": "Graduate",
+  "trouve": true,
+  "essais": 2,
+  "proba_cible": 0.556,
+  "changements": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "avant": 4.0,
+    "apres": 6.0
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "avant": 12.25,
+    "apres": 12.2
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "avant": 21.0,
+    "apres": 6.0
+   }
+  ]
+ },
+ "E15": {
+  "classe_cible": "Graduate",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.736,
+  "changements": [
+   {
+    "variable": "Curricular_units_2nd_sem_grade",
+    "avant": 11.43,
+    "apres": 18.6
+   },
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "avant": 9.0,
+    "apres": 7.0
+   }
+  ]
+ },
+ "R01": {
+  "classe_cible": "Enrolled",
+  "trouve": false,
+  "essais": 60,
+  "changements": [],
+  "cible_de_repli": true
+ },
+ "R02": {
+  "classe_cible": "Graduate",
+  "trouve": true,
+  "essais": 2,
+  "proba_cible": 0.561,
+  "changements": [
+   {
+    "variable": "Curricular_units_2nd_sem_evaluations",
+    "avant": 10.0,
+    "apres": 28.0
+   },
+   {
+    "variable": "Scholarship_holder",
+    "avant": 0.0,
+    "apres": 1.0
+   }
+  ]
+ },
+ "R03": {
+  "classe_cible": "Dropout",
+  "trouve": true,
+  "essais": 1,
+  "proba_cible": 0.863,
+  "changements": [
+   {
+    "variable": "Curricular_units_2nd_sem_approved",
+    "avant": 6.0,
+    "apres": 1.0
+   },
+   {
+    "variable": "Tuition_fees_up_to_date",
+    "avant": 1.0,
+    "apres": 0.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+<explication_xai instance="R01">
+<contrefactuel classe_cible="Enrolled">
+Aucun contrefactuel valide trouvé.
+</contrefactuel>
+</explication_xai>

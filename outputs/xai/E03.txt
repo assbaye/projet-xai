@@ -1,0 +1,7 @@
+<explication_xai instance="E03">
+<contrefactuel classe_cible="Graduate">
+Pour que le modèle prédise Graduate, il faudrait changer :
+- UE validées au S2 : 0 -> 5
+- Moyenne au S2 (sur 20) : 0 -> 12.7
+</contrefactuel>
+</explication_xai>

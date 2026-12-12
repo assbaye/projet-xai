@@ -1,0 +1,8 @@
+<explication_xai instance="E01">
+<contrefactuel classe_cible="Enrolled">
+Pour que le modèle prédise Enrolled, il faudrait changer :
+- UE validées au S2 : 0 -> 6
+- Moyenne au S2 (sur 20) : 0 -> 10
+- Frais de scolarité à jour : non -> oui
+</contrefactuel>
+</explication_xai>
