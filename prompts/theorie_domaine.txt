@@ -1,0 +1,56 @@
+1. Contexte
+- Données d'un établissement d'enseignement supérieur portugais : 4 424 étudiants inscrits en licence entre 2008 et 2019.
+- Les variables décrivent l'étudiant à son inscription, son milieu familial et social, et ses résultats de première année (premier semestre S1 et second semestre S2).
+- La classe est la situation de l'étudiant à la fin de la durée normale de sa formation :
+  - Dropout (décrochage) : a quitté la formation sans diplôme ;
+  - Enrolled (toujours inscrit) : n'a ni abandonné ni obtenu son diplôme dans la durée normale, il est encore inscrit ;
+  - Graduate (diplômé) : a obtenu son diplôme dans la durée normale.
+- Répartition : 50 % de diplômés, 32 % de décrocheurs, 18 % d'étudiants toujours inscrits.
+
+2. Sens des variables et unités
+- UE = unité d'enseignement (un cours). Pour chaque semestre :
+  - UE inscrites : nombre de cours suivis ;
+  - UE validées : nombre de cours réussis ;
+  - UE créditées : cours reconnus par équivalence (parcours antérieur), sans les repasser ;
+  - évaluations passées : nombre d'examens ou contrôles passés ;
+  - UE sans évaluation : cours suivis sans aucune évaluation passée ;
+  - moyenne du semestre : sur 20, calculée uniquement sur les UE validées. Au Portugal, un cours est validé à partir de 10/20.
+- Note d'admission et note du diplôme précédent : sur 200.
+- Rang du vœu : 0 = premier choix de formation, 9 = dernier choix.
+- Frais de scolarité à jour : l'étudiant a payé ses frais d'inscription. Débiteur : l'étudiant a une dette envers l'établissement.
+- Boursier : l'étudiant reçoit une bourse d'études.
+- Déplacé : l'étudiant vit loin de son domicile familial pour ses études.
+- International : l'étudiant n'a pas la nationalité portugaise.
+- Taux de chômage, inflation, croissance du PIB : valeurs nationales de l'année d'inscription. Elles sont identiques pour tous les étudiants inscrits la même année et ne décrivent pas l'étudiant.
+
+3. Bornes
+- Moyenne d'un semestre : 0 ou entre 10 et 20.
+- Notes d'admission et du diplôme précédent : sur 200 ; entre 95 et 190 dans les données.
+- Âge à l'inscription : entre 17 et 70 ans.
+- UE inscrites : de 0 à 26 au S1 et de 0 à 23 au S2 ; aucun nombre d'UE n'est négatif ni décimal.
+- Rang du vœu : entre 0 et 9.
+
+4. Dépendances entre variables
+- Pour chaque semestre : UE validées <= UE inscrites et évaluations passées >= UE validées (toujours vrai) ; UE sans évaluation <= UE inscrites (vrai sauf 3 cas sur 4 424).
+- Moyenne = 0 si et seulement si aucune UE n'est validée. Une moyenne de 0 ne veut donc PAS dire « 0/20 » : elle veut dire « aucun cours validé ». Il ne faut jamais l'écrire comme une note de 0.
+- Augmenter les UE validées impose une moyenne d'au moins 10 et ne peut pas dépasser les UE inscrites.
+- 0 UE inscrite n'est pas forcément un abandon : 180 étudiants n'ont aucune UE inscrite, dont 75 ont obtenu leur diplôme (parcours particuliers, équivalences).
+- Les résultats du S1 et du S2 sont très liés (corrélation de 0,90 pour les UE validées et de 0,84 pour la moyenne) : ce sont deux mesures de la même réussite, pas deux causes indépendantes.
+
+5. Variables immuables et variables sur lesquelles on peut agir
+- Immuables (ne jamais recommander de les changer) : âge, genre, nationalité, statut international, état civil, besoins éducatifs particuliers, statut de déplacé, diplôme et profession de chaque parent, diplôme précédent et sa note, note d'admission, voie d'admission, rang du vœu, filière suivie, cours du jour ou du soir, taux de chômage, inflation, croissance du PIB.
+- On peut agir (pour les semestres à venir, avec l'aide de l'établissement) sur : les UE validées, la moyenne, les évaluations passées, les UE sans évaluation, le paiement des frais de scolarité, la dette envers l'établissement, la demande d'une bourse.
+- Les résultats de première année sont passés : une recommandation porte sur la suite (rattrapages, semestres suivants, accompagnement), pas sur la modification du passé.
+- Obtenir une bourse ou régler une dette ne dépend pas que de l'étudiant : présenter ces pistes comme des démarches possibles (service social, aides financières), pas comme une décision simple.
+
+6. Associations observées dans les données (ce ne sont pas des causes démontrées)
+- Frais de scolarité non à jour : 87 % de décrochage, contre 25 % quand ils sont à jour.
+- Débiteur : 62 % de décrochage, contre 28 % sinon.
+- Boursier : 12 % de décrochage, contre 39 % sinon.
+- Aucune UE validée au S2 : 84 % de ces étudiants ont décroché.
+- Le genre, la nationalité, l'âge et le milieu familial sont aussi associés à la classe, mais ce sont des caractéristiques de la personne : ne jamais les présenter comme une cause, un reproche ou un levier d'action.
+
+7. Lecture des sorties du modèle
+- Les probabilités sont des estimations du modèle, pas une certitude ni un verdict. Le modèle a été entraîné en donnant plus de poids aux classes rares, ce qui le pousse à surestimer un peu la classe Enrolled.
+- La classe Enrolled est la plus difficile à prédire (le modèle en reconnaît environ 2 sur 3) : une prédiction Enrolled doit être présentée avec prudence.
+- Les explications (contributions, règles, contrefactuels) décrivent le raisonnement du modèle, pas la réalité de la vie de l'étudiant.

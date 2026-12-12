@@ -50,9 +50,12 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
 3. Instances et explications XAI (blocs 4 et 5) :
    - `notebooks/06_anchors.ipynb` : règles Anchors (au plus 5 conditions) → `outputs/xai/anchors.json`,
      puis réécriture de `outputs/xai/<id>.txt`. Outils : `src/anchors_utils.py`. Explications : `docs/bloc5_anchors.md`.
-4. Génération par les LLMs : à compléter
-5. Évaluation par le juge : à compléter
-6. Tableau de bord : à compléter
+4. Théorie du domaine (bloc 6) : `prompts/theorie_domaine.txt`, injectée dans N2, N3 et le juge par
+   `src/prompts.py` ; vérifiée sur les données par `notebooks/07_theorie_domaine.ipynb`.
+   Explications : `docs/bloc6_theorie_domaine.md`.
+5. Génération par les LLMs : à compléter
+6. Évaluation par le juge : à compléter
+7. Tableau de bord : à compléter
 
 ## Règles d'équipe
 
