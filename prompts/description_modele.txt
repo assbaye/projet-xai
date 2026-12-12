@@ -1,0 +1,2 @@
+Modèle de gradient boosting (LightGBM) entraîné sur 3 096 étudiants pour prédire la situation d'un étudiant à la fin de la durée normale de sa formation : Dropout (décrochage), Enrolled (toujours inscrit) ou Graduate (diplômé).
+Performance mesurée sur 1 328 étudiants que le modèle n'a jamais vus : il détecte 71 % des décrocheurs ; quand il prédit un décrochage, il a raison dans 84 % des cas ; il reconnaît 66 % des étudiants toujours inscrits et 82 % des diplômés.

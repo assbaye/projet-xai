@@ -53,7 +53,16 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
 4. Théorie du domaine (bloc 6) : `prompts/theorie_domaine.txt`, injectée dans N2, N3 et le juge par
    `src/prompts.py` ; vérifiée sur les données par `notebooks/07_theorie_domaine.ipynb`.
    Explications : `docs/bloc6_theorie_domaine.md`.
-5. Génération par les LLMs : à compléter
+5. Génération par les LLMs (bloc 7) : `src/generation.py`, une campagne par LLM
+   (15 instances x 3 types d'explication x 5 niveaux = 225 appels), reprise automatique grâce au cache :
+   ```bash
+   python -m src.generation --provider gemini --model gemini-2.5-flash --dry-run   # plan, sans appel
+   python -m src.generation --provider gemini --model gemini-2.5-flash             # campagne complète
+   python -m src.generation --provider gemini --model gemini-2.5-flash --jeu reglage   # mise au point des prompts
+   ```
+   Sortie : `outputs/generations/<fournisseur>__<modele>.jsonl`. Le champ `{modele}` des prompts vient de
+   `prompts/description_modele.txt` ; la version de chaque prompt (`n2_95e39d1f`...) est un hachage des
+   fichiers utilisés, journalisé avec chaque appel.
 6. Évaluation par le juge : à compléter
 7. Tableau de bord : à compléter
 
