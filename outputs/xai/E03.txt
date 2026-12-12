@@ -1,4 +1,7 @@
 <explication_xai instance="E03">
+<anchors precision="0.97" couverture="0.01">
+SI UE validées au S2 <= 2.00 ET Niveau de diplôme de la mère = Inconnu ALORS Dropout
+</anchors>
 <contrefactuel classe_cible="Graduate">
 Pour que le modèle prédise Graduate, il faudrait changer :
 - UE validées au S2 : 0 -> 5

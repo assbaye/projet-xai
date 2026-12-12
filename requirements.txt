@@ -8,7 +8,7 @@ lightgbm
 imbalanced-learn
 shap
 lime
-alibi
+anchor-exp      # Anchors : implémentation des auteurs (alibi n'est pas installable avec Python >= 3.13)
 dice-ml
 ucimlrepo
 matplotlib

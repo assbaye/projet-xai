@@ -1,0 +1,357 @@
+{
+ "E01": {
+  "classe": "Dropout",
+  "regle": [
+   "Tuition_fees_up_to_date = non",
+   "Curricular_units_2nd_sem_approved <= 2.00"
+  ],
+  "precision": 0.987,
+  "couverture": 0.077,
+  "n_test": 91
+ },
+ "E02": {
+  "classe": "Dropout",
+  "regle": [
+   "Curricular_units_2nd_sem_approved <= 5.00",
+   "Mothers_occupation = Étudiant",
+   "Curricular_units_1st_sem_approved <= 3.00",
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Curricular_units_1st_sem_grade <= 12.33"
+  ],
+  "precision": 0.956,
+  "couverture": 0.006,
+  "n_test": 5
+ },
+ "E03": {
+  "classe": "Dropout",
+  "regle": [
+   "Curricular_units_2nd_sem_approved <= 2.00",
+   "Mothers_qualification = Inconnu"
+  ],
+  "precision": 0.973,
+  "couverture": 0.015,
+  "n_test": 22
+ },
+ "E04": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 3.00",
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Age_at_enrollment <= 20.00",
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "2.00 < Curricular_units_2nd_sem_approved <= 5.00",
+   "Tuition_fees_up_to_date = oui",
+   "Admission_grade <= 126.00",
+   "Curricular_units_2nd_sem_grade > 10.75",
+   "Displaced = oui",
+   "Curricular_units_1st_sem_grade > 11.00"
+  ],
+  "precision": 0.962,
+  "couverture": 0.003,
+  "n_test": 4
+ },
+ "E05": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 5.00",
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "2.00 < Curricular_units_2nd_sem_approved <= 5.00",
+   "Age_at_enrollment <= 25.00",
+   "Tuition_fees_up_to_date = oui",
+   "Scholarship_holder = non",
+   "Curricular_units_2nd_sem_credited <= 0.00",
+   "Curricular_units_2nd_sem_grade > 10.75",
+   "Curricular_units_1st_sem_enrolled > 5.00",
+   "Debtor = non",
+   "Curricular_units_1st_sem_grade > 11.00",
+   "Curricular_units_1st_sem_credited <= 0.00",
+   "Curricular_units_2nd_sem_enrolled > 5.00",
+   "Daytime_evening_attendance = journée",
+   "Nationality = portugaise",
+   "GDP <= 1.79",
+   "Educational_special_needs = non",
+   "Marital_status = célibataire",
+   "Admission_grade <= 135.00",
+   "Previous_qualification = Enseignement secondaire (12e année ou équivalent)",
+   "Inflation_rate > 2.60"
+  ],
+  "precision": 0.955,
+  "couverture": 0.004,
+  "n_test": 4
+ },
+ "E06": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 3.00",
+   "Curricular_units_2nd_sem_evaluations > 6.00",
+   "Curricular_units_2nd_sem_approved <= 5.00",
+   "19.00 < Age_at_enrollment <= 20.00",
+   "10.75 < Curricular_units_2nd_sem_grade <= 12.20",
+   "Tuition_fees_up_to_date = oui",
+   "117.80 < Admission_grade <= 126.00",
+   "Curricular_units_2nd_sem_enrolled <= 6.00",
+   "Curricular_units_1st_sem_enrolled <= 6.00",
+   "Curricular_units_2nd_sem_credited <= 0.00",
+   "Previous_qualification = Enseignement secondaire (12e année ou équivalent)",
+   "Curricular_units_1st_sem_credited <= 0.00",
+   "Curricular_units_2nd_sem_without_evaluations <= 0.00",
+   "Nationality = portugaise",
+   "International = non",
+   "Curricular_units_1st_sem_evaluations > 6.00",
+   "Marital_status = célibataire",
+   "Unemployment_rate <= 11.10",
+   "125.00 < Previous_qualification_grade <= 140.00",
+   "Daytime_evening_attendance = journée",
+   "Application_order <= 1.00",
+   "Debtor = non",
+   "Inflation_rate <= 1.40",
+   "Educational_special_needs = non",
+   "GDP <= 1.79",
+   "Curricular_units_1st_sem_grade <= 13.40",
+   "Mothers_occupation = Ouvriers non qualifiés",
+   "Application_mode = Changement de filière",
+   "Mothers_qualification = Éducation de base 3e cycle (9e-11e année) ou équivalent",
+   "Course = Design de la communication",
+   "Fathers_qualification = Éducation de base 3e cycle (9e-11e année) ou équivalent"
+  ],
+  "precision": 0.85,
+  "couverture": 0.0,
+  "n_test": 1
+ },
+ "E07": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 5.00",
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Age_at_enrollment <= 20.00",
+   "2.00 < Curricular_units_2nd_sem_approved <= 5.00",
+   "Tuition_fees_up_to_date = oui",
+   "Course = Soins infirmiers",
+   "Scholarship_holder = non",
+   "Curricular_units_2nd_sem_credited <= 0.00",
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "Gender = femme",
+   "Inflation_rate <= 1.40"
+  ],
+  "precision": 0.961,
+  "couverture": 0.001,
+  "n_test": 2
+ },
+ "E08": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 3.00",
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Age_at_enrollment <= 20.00",
+   "Admission_grade <= 126.00",
+   "2.00 < Curricular_units_2nd_sem_approved <= 5.00",
+   "Tuition_fees_up_to_date = oui",
+   "Curricular_units_1st_sem_evaluations > 6.00",
+   "Curricular_units_1st_sem_credited <= 0.00",
+   "10.75 < Curricular_units_2nd_sem_grade <= 13.33",
+   "Previous_qualification_grade <= 133.10",
+   "GDP <= 1.79",
+   "Marital_status = célibataire",
+   "Debtor = non"
+  ],
+  "precision": 0.95,
+  "couverture": 0.005,
+  "n_test": 6
+ },
+ "E09": {
+  "classe": "Graduate",
+  "regle": [
+   "Curricular_units_2nd_sem_approved > 5.00",
+   "Course = Service social",
+   "Curricular_units_1st_sem_grade > 11.00"
+  ],
+  "precision": 0.966,
+  "couverture": 0.047,
+  "n_test": 47
+ },
+ "E10": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 3.00",
+   "Fathers_qualification = Supérieur – bachelor",
+   "Curricular_units_2nd_sem_grade <= 12.20",
+   "Mothers_occupation = Techniciens et professions intermédiaires",
+   "Unemployment_rate <= 9.40",
+   "Tuition_fees_up_to_date = oui",
+   "117.80 < Admission_grade <= 126.00",
+   "Age_at_enrollment <= 19.00",
+   "Scholarship_holder = non",
+   "Daytime_evening_attendance = journée",
+   "-1.70 < GDP <= 0.32",
+   "Marital_status = célibataire",
+   "Nationality = portugaise",
+   "Debtor = non",
+   "Previous_qualification = Enseignement secondaire (12e année ou équivalent)",
+   "Previous_qualification_grade <= 133.10",
+   "Displaced = oui",
+   "Educational_special_needs = non",
+   "International = non",
+   "Curricular_units_2nd_sem_without_evaluations <= 0.00",
+   "Application_mode = 1re phase – contingent général",
+   "1.40 < Inflation_rate <= 2.60",
+   "Curricular_units_1st_sem_credited <= 0.00",
+   "Curricular_units_1st_sem_without_evaluations <= 0.00",
+   "Curricular_units_2nd_sem_credited <= 0.00",
+   "Mothers_qualification = Supérieur – bachelor",
+   "Course = Animation et design multimédia",
+   "Fathers_occupation = Spécialistes des activités intellectuelles et scientifiques",
+   "Curricular_units_2nd_sem_approved <= 5.00",
+   "Application_order <= 1.00",
+   "Curricular_units_1st_sem_grade <= 12.33"
+  ],
+  "precision": 0.889,
+  "couverture": 0.0,
+  "n_test": 1
+ },
+ "E11": {
+  "classe": "Graduate",
+  "regle": [
+   "Curricular_units_2nd_sem_approved > 5.00",
+   "Scholarship_holder = oui",
+   "Previous_qualification_grade > 140.00"
+  ],
+  "precision": 0.977,
+  "couverture": 0.04,
+  "n_test": 50
+ },
+ "E12": {
+  "classe": "Graduate",
+  "regle": [
+   "Curricular_units_2nd_sem_approved > 5.00",
+   "Curricular_units_2nd_sem_grade > 13.33",
+   "Scholarship_holder = oui"
+  ],
+  "precision": 0.991,
+  "couverture": 0.066,
+  "n_test": 93
+ },
+ "E13": {
+  "classe": "Graduate",
+  "regle": [
+   "Curricular_units_2nd_sem_approved > 5.00",
+   "Curricular_units_1st_sem_grade > 13.40",
+   "Curricular_units_1st_sem_evaluations <= 6.00"
+  ],
+  "precision": 0.971,
+  "couverture": 0.037,
+  "n_test": 39
+ },
+ "E14": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "Course = Soins vétérinaires",
+   "2.00 < Curricular_units_2nd_sem_approved <= 5.00",
+   "Tuition_fees_up_to_date = oui",
+   "Curricular_units_1st_sem_grade <= 13.40",
+   "Scholarship_holder = non",
+   "5.00 < Curricular_units_2nd_sem_enrolled <= 6.00",
+   "Marital_status = célibataire",
+   "Unemployment_rate > 9.40",
+   "Curricular_units_2nd_sem_grade <= 13.33",
+   "Application_order <= 2.00"
+  ],
+  "precision": 0.952,
+  "couverture": 0.004,
+  "n_test": 9
+ },
+ "E15": {
+  "classe": "Enrolled",
+  "regle": [
+   "8.00 < Curricular_units_2nd_sem_evaluations <= 10.00",
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "6.00 < Curricular_units_2nd_sem_enrolled <= 7.00",
+   "Curricular_units_2nd_sem_approved > 2.00",
+   "10.75 < Curricular_units_2nd_sem_grade <= 12.20",
+   "Tuition_fees_up_to_date = oui",
+   "Curricular_units_1st_sem_grade <= 13.40",
+   "Scholarship_holder = non",
+   "Mothers_occupation = Personnel administratif",
+   "Previous_qualification = Enseignement secondaire (12e année ou équivalent)",
+   "Daytime_evening_attendance = journée",
+   "Unemployment_rate <= 13.90",
+   "Application_order <= 1.00",
+   "Debtor = non",
+   "Curricular_units_2nd_sem_without_evaluations <= 0.00",
+   "125.00 < Previous_qualification_grade <= 140.00",
+   "Nationality = portugaise",
+   "Educational_special_needs = non",
+   "Inflation_rate > 0.30",
+   "Admission_grade <= 135.00",
+   "International = non",
+   "Application_mode = 1re phase – contingent général",
+   "Curricular_units_1st_sem_without_evaluations <= 0.00",
+   "Fathers_qualification = Éducation de base 2e cycle (6e-8e année) ou équivalent",
+   "Mothers_qualification = Éducation de base 3e cycle (9e-11e année) ou équivalent",
+   "Gender = homme",
+   "Course = Tourisme",
+   "GDP <= 1.79",
+   "Fathers_occupation = Ouvriers qualifiés de l'industrie, du bâtiment et artisans",
+   "Age_at_enrollment > 19.00"
+  ],
+  "precision": 0.952,
+  "couverture": 0.0,
+  "n_test": 1
+ },
+ "R01": {
+  "classe": "Dropout",
+  "regle": [
+   "Curricular_units_2nd_sem_approved <= 2.00",
+   "Mothers_occupation = Étudiant"
+  ],
+  "precision": 0.979,
+  "couverture": 0.016,
+  "n_test": 23
+ },
+ "R02": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "5.00 < Curricular_units_2nd_sem_approved <= 6.00",
+   "Curricular_units_1st_sem_grade <= 12.33",
+   "Scholarship_holder = non",
+   "Tuition_fees_up_to_date = oui",
+   "10.75 < Curricular_units_2nd_sem_grade <= 12.20",
+   "Previous_qualification = Enseignement secondaire (12e année ou équivalent)",
+   "Application_order <= 1.00",
+   "Inflation_rate <= 1.40",
+   "Nationality = portugaise",
+   "Admission_grade <= 126.00",
+   "International = non",
+   "9.40 < Unemployment_rate <= 13.90",
+   "GDP > 0.32",
+   "125.00 < Previous_qualification_grade <= 133.10",
+   "6.00 < Curricular_units_2nd_sem_enrolled <= 7.00",
+   "Curricular_units_2nd_sem_without_evaluations <= 0.00",
+   "Curricular_units_1st_sem_without_evaluations <= 0.00",
+   "Curricular_units_1st_sem_approved > 3.00",
+   "Gender = femme",
+   "Curricular_units_1st_sem_enrolled > 6.00",
+   "Educational_special_needs = non",
+   "Debtor = oui",
+   "Course = Service social (cours du soir)",
+   "Mothers_qualification = Éducation de base 1er cycle (4e/5e année) ou équivalent"
+  ],
+  "precision": 1.0,
+  "couverture": 0.0,
+  "n_test": 1
+ },
+ "R03": {
+  "classe": "Graduate",
+  "regle": [
+   "Curricular_units_2nd_sem_approved > 5.00",
+   "Scholarship_holder = oui",
+   "Curricular_units_1st_sem_approved > 5.00"
+  ],
+  "precision": 0.983,
+  "couverture": 0.137,
+  "n_test": 187
+ }
+}

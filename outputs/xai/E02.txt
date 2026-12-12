@@ -1,4 +1,7 @@
 <explication_xai instance="E02">
+<anchors precision="0.96" couverture="0.01">
+SI UE validées au S2 <= 5.00 ET Profession de la mère = Étudiant ET UE validées au S1 <= 3.00 ET Nombre d'évaluations passées au S2 > 8.00 ET Moyenne au S1 (sur 20) <= 12.33 ALORS Dropout
+</anchors>
 <contrefactuel classe_cible="Graduate">
 Pour que le modèle prédise Graduate, il faudrait changer :
 - UE validées au S1 : 3 -> 5

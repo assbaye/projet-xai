@@ -1,4 +1,7 @@
 <explication_xai instance="R03">
+<anchors precision="0.98" couverture="0.14">
+SI UE validées au S2 > 5.00 ET Boursier = oui ET UE validées au S1 > 5.00 ALORS Graduate
+</anchors>
 <contrefactuel classe_cible="Dropout">
 Pour que le modèle prédise Dropout, il faudrait changer :
 - UE validées au S2 : 6 -> 1

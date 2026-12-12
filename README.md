@@ -47,7 +47,9 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
    - `notebooks/02_modeles_arbre_logreg_knn_svm.ipynb` : arbre de décision, régression logistique, KNN, SVM ;
    - protocole commun à tous les modèles : `src/model_eval.py` (`evaluate_model`, `summary_table`) ;
      tableau récapitulatif : `outputs/models/tableau_recapitulatif.csv`. Explications : `docs/bloc3_modeles.md`.
-3. Instances et explications XAI : `notebooks/03_...`
+3. Instances et explications XAI (blocs 4 et 5) :
+   - `notebooks/06_anchors.ipynb` : règles Anchors (au plus 5 conditions) → `outputs/xai/anchors.json`,
+     puis réécriture de `outputs/xai/<id>.txt`. Outils : `src/anchors_utils.py`. Explications : `docs/bloc5_anchors.md`.
 4. Génération par les LLMs : à compléter
 5. Évaluation par le juge : à compléter
 6. Tableau de bord : à compléter

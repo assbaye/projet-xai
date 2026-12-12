@@ -1,4 +1,7 @@
 <explication_xai instance="E09">
+<anchors precision="0.97" couverture="0.05">
+SI UE validées au S2 > 5.00 ET Filière suivie = Service social ET Moyenne au S1 (sur 20) > 11.00 ALORS Graduate
+</anchors>
 <contrefactuel classe_cible="Dropout">
 Pour que le modèle prédise Dropout, il faudrait changer :
 - UE validées au S2 : 6 -> 0

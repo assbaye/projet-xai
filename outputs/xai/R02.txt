@@ -1,4 +1,7 @@
 <explication_xai instance="R02">
+<anchors precision="0.64" couverture="0.08">
+SI Nombre d'évaluations passées au S1 > 8.00 ET Nombre d'évaluations passées au S2 > 8.00 ET 2.00 < UE validées au S2 <= 6.00 ET Moyenne au S1 (sur 20) <= 12.33 ALORS Enrolled
+</anchors>
 <contrefactuel classe_cible="Graduate">
 Pour que le modèle prédise Graduate, il faudrait changer :
 - Nombre d'évaluations passées au S2 : 10 -> 28

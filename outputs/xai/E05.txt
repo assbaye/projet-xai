@@ -1,4 +1,7 @@
 <explication_xai instance="E05">
+<anchors precision="0.61" couverture="0.10">
+SI UE validées au S1 <= 5.00 ET Nombre d'évaluations passées au S1 > 8.00 ET 2.00 < UE validées au S2 <= 5.00 ET Âge à l'inscription (années) <= 25.00 ALORS Enrolled
+</anchors>
 <contrefactuel classe_cible="Graduate">
 Pour que le modèle prédise Graduate, il faudrait changer :
 - UE validées au S1 : 4 -> 6

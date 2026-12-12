@@ -1,4 +1,7 @@
 <explication_xai instance="R01">
+<anchors precision="0.98" couverture="0.02">
+SI UE validées au S2 <= 2.00 ET Profession de la mère = Étudiant ALORS Dropout
+</anchors>
 <contrefactuel classe_cible="Enrolled">
 Aucun contrefactuel valide trouvé.
 </contrefactuel>

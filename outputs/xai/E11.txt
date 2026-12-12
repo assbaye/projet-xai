@@ -1,4 +1,7 @@
 <explication_xai instance="E11">
+<anchors precision="0.98" couverture="0.04">
+SI UE validées au S2 > 5.00 ET Boursier = oui ET Note du diplôme précédent (sur 200) > 140.00 ALORS Graduate
+</anchors>
 <contrefactuel classe_cible="Dropout">
 Pour que le modèle prédise Dropout, il faudrait changer :
 - Frais de scolarité à jour : oui -> non

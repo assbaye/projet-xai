@@ -1,4 +1,7 @@
 <explication_xai instance="E10">
+<anchors precision="0.53" couverture="0.00">
+SI UE validées au S1 <= 3.00 ET Niveau de diplôme du père = Supérieur – bachelor ET Moyenne au S2 (sur 20) <= 12.20 ET Profession de la mère = Techniciens et professions intermédiaires ET Taux de chômage national (%) l'année d'inscription <= 9.40 ALORS Enrolled
+</anchors>
 <contrefactuel classe_cible="Dropout">
 Pour que le modèle prédise Dropout, il faudrait changer :
 - Nombre d'évaluations passées au S2 : 0 -> 32

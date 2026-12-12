@@ -1,4 +1,7 @@
 <explication_xai instance="E01">
+<anchors precision="0.99" couverture="0.08">
+SI Frais de scolarité à jour = non ET UE validées au S2 <= 2.00 ALORS Dropout
+</anchors>
 <contrefactuel classe_cible="Enrolled">
 Pour que le modèle prédise Enrolled, il faudrait changer :
 - UE validées au S2 : 0 -> 6

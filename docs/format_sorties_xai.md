@@ -19,6 +19,9 @@ Les 7 variables les plus importantes, triées par valeur absolue décroissante.
 {"E01": {"classe": "Dropout", "regle": ["Tuition_fees_up_to_date <= 0.50", "Curricular_units_2nd_sem_approved <= 1.00"],
          "precision": 0.96, "couverture": 0.12}}
 ```
+Champs ajoutés au rendu (ignorés par la sérialisation, utiles au rapport) : `seuil_atteint` (précision
+estimée >= 0,95), `precision_test`, `couverture_test` et `n_test` (règle réévaluée sur le jeu de test).
+Les règles ont au plus 5 conditions ; voir `docs/bloc5_anchors.md`.
 
 ## dice.json (bayeass)
 ```json

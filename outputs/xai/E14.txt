@@ -1,4 +1,7 @@
 <explication_xai instance="E14">
+<anchors precision="0.62" couverture="0.01">
+SI Nombre d'évaluations passées au S2 > 8.00 ET Nombre d'évaluations passées au S1 > 8.00 ET Filière suivie = Soins vétérinaires ET 2.00 < UE validées au S2 <= 5.00 ALORS Enrolled
+</anchors>
 <contrefactuel classe_cible="Graduate">
 Pour que le modèle prédise Graduate, il faudrait changer :
 - UE validées au S2 : 4 -> 6

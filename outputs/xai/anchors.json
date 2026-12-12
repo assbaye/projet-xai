@@ -1,0 +1,266 @@
+{
+ "E01": {
+  "classe": "Dropout",
+  "regle": [
+   "Tuition_fees_up_to_date = non",
+   "Curricular_units_2nd_sem_approved <= 2.00"
+  ],
+  "precision": 0.987,
+  "couverture": 0.077,
+  "seuil_atteint": true,
+  "precision_test": 1.0,
+  "couverture_test": 0.0685,
+  "n_test": 91
+ },
+ "E02": {
+  "classe": "Dropout",
+  "regle": [
+   "Curricular_units_2nd_sem_approved <= 5.00",
+   "Mothers_occupation = Étudiant",
+   "Curricular_units_1st_sem_approved <= 3.00",
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Curricular_units_1st_sem_grade <= 12.33"
+  ],
+  "precision": 0.956,
+  "couverture": 0.006,
+  "seuil_atteint": true,
+  "precision_test": 1.0,
+  "couverture_test": 0.0038,
+  "n_test": 5
+ },
+ "E03": {
+  "classe": "Dropout",
+  "regle": [
+   "Curricular_units_2nd_sem_approved <= 2.00",
+   "Mothers_qualification = Inconnu"
+  ],
+  "precision": 0.973,
+  "couverture": 0.015,
+  "seuil_atteint": true,
+  "precision_test": 1.0,
+  "couverture_test": 0.0166,
+  "n_test": 22
+ },
+ "E04": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 3.00",
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Age_at_enrollment <= 20.00",
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "Curricular_units_2nd_sem_approved > 2.00"
+  ],
+  "precision": 0.713,
+  "couverture": 0.015,
+  "seuil_atteint": false,
+  "precision_test": 0.538,
+  "couverture_test": 0.0098,
+  "n_test": 13
+ },
+ "E05": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 5.00",
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "2.00 < Curricular_units_2nd_sem_approved <= 5.00",
+   "Age_at_enrollment <= 25.00"
+  ],
+  "precision": 0.614,
+  "couverture": 0.095,
+  "seuil_atteint": false,
+  "precision_test": 0.695,
+  "couverture_test": 0.0986,
+  "n_test": 131
+ },
+ "E06": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 3.00",
+   "Curricular_units_2nd_sem_evaluations > 6.00",
+   "Curricular_units_2nd_sem_approved <= 5.00",
+   "Age_at_enrollment <= 25.00",
+   "Curricular_units_2nd_sem_grade > 10.75"
+  ],
+  "precision": 0.662,
+  "couverture": 0.051,
+  "seuil_atteint": false,
+  "precision_test": 0.738,
+  "couverture_test": 0.0459,
+  "n_test": 61
+ },
+ "E07": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 5.00",
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Age_at_enrollment <= 20.00",
+   "2.00 < Curricular_units_2nd_sem_approved <= 5.00"
+  ],
+  "precision": 0.686,
+  "couverture": 0.064,
+  "seuil_atteint": false,
+  "precision_test": 0.69,
+  "couverture_test": 0.0753,
+  "n_test": 100
+ },
+ "E08": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 3.00",
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Age_at_enrollment <= 20.00",
+   "Admission_grade <= 126.00"
+  ],
+  "precision": 0.673,
+  "couverture": 0.026,
+  "seuil_atteint": false,
+  "precision_test": 0.647,
+  "couverture_test": 0.0256,
+  "n_test": 34
+ },
+ "E09": {
+  "classe": "Graduate",
+  "regle": [
+   "Curricular_units_2nd_sem_approved > 5.00",
+   "Course = Service social",
+   "Curricular_units_1st_sem_grade > 11.00"
+  ],
+  "precision": 0.966,
+  "couverture": 0.047,
+  "seuil_atteint": true,
+  "precision_test": 1.0,
+  "couverture_test": 0.0354,
+  "n_test": 47
+ },
+ "E10": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_approved <= 3.00",
+   "Fathers_qualification = Supérieur – bachelor",
+   "Curricular_units_2nd_sem_grade <= 12.20",
+   "Mothers_occupation = Techniciens et professions intermédiaires",
+   "Unemployment_rate <= 9.40"
+  ],
+  "precision": 0.526,
+  "couverture": 0.0,
+  "seuil_atteint": false,
+  "precision_test": 1.0,
+  "couverture_test": 0.0008,
+  "n_test": 1
+ },
+ "E11": {
+  "classe": "Graduate",
+  "regle": [
+   "Curricular_units_2nd_sem_approved > 5.00",
+   "Scholarship_holder = oui",
+   "Previous_qualification_grade > 140.00"
+  ],
+  "precision": 0.977,
+  "couverture": 0.04,
+  "seuil_atteint": true,
+  "precision_test": 1.0,
+  "couverture_test": 0.0377,
+  "n_test": 50
+ },
+ "E12": {
+  "classe": "Graduate",
+  "regle": [
+   "Curricular_units_2nd_sem_approved > 5.00",
+   "Curricular_units_2nd_sem_grade > 13.33",
+   "Scholarship_holder = oui"
+  ],
+  "precision": 0.991,
+  "couverture": 0.066,
+  "seuil_atteint": true,
+  "precision_test": 1.0,
+  "couverture_test": 0.07,
+  "n_test": 93
+ },
+ "E13": {
+  "classe": "Graduate",
+  "regle": [
+   "Curricular_units_2nd_sem_approved > 5.00",
+   "Curricular_units_1st_sem_grade > 13.40",
+   "Curricular_units_1st_sem_evaluations <= 6.00"
+  ],
+  "precision": 0.971,
+  "couverture": 0.037,
+  "seuil_atteint": true,
+  "precision_test": 0.974,
+  "couverture_test": 0.0294,
+  "n_test": 39
+ },
+ "E14": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "Course = Soins vétérinaires",
+   "2.00 < Curricular_units_2nd_sem_approved <= 5.00"
+  ],
+  "precision": 0.62,
+  "couverture": 0.015,
+  "seuil_atteint": false,
+  "precision_test": 0.762,
+  "couverture_test": 0.0158,
+  "n_test": 21
+ },
+ "E15": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "Curricular_units_2nd_sem_enrolled <= 7.00",
+   "Curricular_units_2nd_sem_approved > 2.00",
+   "Curricular_units_2nd_sem_grade <= 13.33"
+  ],
+  "precision": 0.609,
+  "couverture": 0.103,
+  "seuil_atteint": false,
+  "precision_test": 0.588,
+  "couverture_test": 0.1114,
+  "n_test": 148
+ },
+ "R01": {
+  "classe": "Dropout",
+  "regle": [
+   "Curricular_units_2nd_sem_approved <= 2.00",
+   "Mothers_occupation = Étudiant"
+  ],
+  "precision": 0.979,
+  "couverture": 0.016,
+  "seuil_atteint": true,
+  "precision_test": 1.0,
+  "couverture_test": 0.0173,
+  "n_test": 23
+ },
+ "R02": {
+  "classe": "Enrolled",
+  "regle": [
+   "Curricular_units_1st_sem_evaluations > 8.00",
+   "Curricular_units_2nd_sem_evaluations > 8.00",
+   "2.00 < Curricular_units_2nd_sem_approved <= 6.00",
+   "Curricular_units_1st_sem_grade <= 12.33"
+  ],
+  "precision": 0.639,
+  "couverture": 0.081,
+  "seuil_atteint": false,
+  "precision_test": 0.604,
+  "couverture_test": 0.0836,
+  "n_test": 111
+ },
+ "R03": {
+  "classe": "Graduate",
+  "regle": [
+   "Curricular_units_2nd_sem_approved > 5.00",
+   "Scholarship_holder = oui",
+   "Curricular_units_1st_sem_approved > 5.00"
+  ],
+  "precision": 0.983,
+  "couverture": 0.137,
+  "seuil_atteint": true,
+  "precision_test": 0.984,
+  "couverture_test": 0.1408,
+  "n_test": 187
+ }
+}
