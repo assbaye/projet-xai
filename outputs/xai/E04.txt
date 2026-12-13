@@ -15,7 +15,7 @@ SI UE validées au S1 <= 3.00 ET Nombre d'évaluations passées au S2 > 8.00 ET 
 </anchors>
 <contrefactuel classe_cible="Dropout">
 Pour que le modèle prédise Dropout, il faudrait changer :
-- Nombre d'évaluations passées au S2 : 9 -> 30
+- Nombre d'évaluations passées au S2 : 9 -> 10
 - Frais de scolarité à jour : oui -> non
 </contrefactuel>
 </explication_xai>

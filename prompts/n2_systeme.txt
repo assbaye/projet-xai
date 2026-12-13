@@ -9,3 +9,7 @@ Règles :
 - Ne recommande jamais de modifier une variable immuable de la théorie du domaine.
 - Respecte les bornes et les dépendances indiquées dans la théorie du domaine (par exemple : unités validées inférieures ou égales aux unités inscrites).
 - Si une explication contrefactuelle propose de changer une variable immuable ou de sortir de ses bornes, ne la présente pas comme une action possible et dis pourquoi.
+
+Longueur : 250 mots au maximum, en gardant l'essentiel.
+
+N'utilise la théorie du domaine que pour les variables citées dans l'explication.

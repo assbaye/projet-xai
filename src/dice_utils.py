@@ -20,6 +20,7 @@ NUM_ACTION = [v for v in ACTIONNABLES if v.startswith("Curricular_units")]
 NOTES = [v for v in NUM_ACTION if v.endswith("_grade")]
 ENTIERS = [v for v in NUM_ACTION if not v.endswith("_grade")]
 SEMESTRES = ("1st", "2nd")
+RATIO_EVAL_MAX = 2.0   # évaluations <= 2 x UE inscrites (ou valeur d'origine si plus haute)
 
 
 def plages(X_train: pd.DataFrame) -> dict:
@@ -32,7 +33,7 @@ def plages(X_train: pd.DataFrame) -> dict:
     return p
 
 
-def reparer(ligne: pd.Series) -> pd.Series:
+def reparer(ligne: pd.Series, ref: pd.Series | None = None) -> pd.Series:
     """Rend un contrefactuel cohérent : entiers, UE validées <= inscrites, notes plausibles."""
     r = ligne.copy().astype(float)
     for s in SEMESTRES:
@@ -40,7 +41,10 @@ def reparer(ligne: pd.Series) -> pd.Series:
         enr = max(0, round(r[p + "enrolled"]))
         app = min(max(0, round(r[p + "approved"])), enr)
         sans = min(max(0, round(r[p + "without_evaluations"])), enr)
-        ev = max(max(0, round(r[p + "evaluations"])), app)
+        plafond = round(RATIO_EVAL_MAX * enr)
+        if ref is not None:                      # ne jamais baisser sous la valeur d'origine
+            plafond = max(plafond, int(ref[p + "evaluations"]))
+        ev = max(min(max(0, round(r[p + "evaluations"])), plafond), app)
         note = float(r[p + "grade"])
         if app == 0:
             note = 0.0                      # aucune UE validée : pas de moyenne

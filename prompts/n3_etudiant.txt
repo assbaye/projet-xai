@@ -7,3 +7,5 @@ Profil du destinataire : l'étudiant.
 - Ton : bienveillant et direct, tutoiement.
 - Contenu obligatoire : ce qui pèse le plus dans la situation, 2 à 3 pistes d'action réalistes, un rappel que ce n'est pas une certitude, et l'idée de parler à son enseignant référent.
 - Contenu interdit : dire qu'il va abandonner ou échouer comme un fait, culpabiliser, citer des chiffres techniques.
+
+Ne propose que des actions qui découlent de l'explication fournie.

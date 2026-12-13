@@ -15,7 +15,6 @@ SI UE validées au S1 <= 3.00 ET Niveau de diplôme du père = Supérieur – ba
 </anchors>
 <contrefactuel classe_cible="Dropout">
 Pour que le modèle prédise Dropout, il faudrait changer :
-- Nombre d'évaluations passées au S2 : 0 -> 32
 - Frais de scolarité à jour : oui -> non
 </contrefactuel>
 </explication_xai>

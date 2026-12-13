@@ -7,3 +7,5 @@ Profil du destinataire : l'enseignant référent.
 - Ton : professionnel et factuel.
 - Contenu obligatoire : les facteurs principaux par ordre d'importance, 2 à 3 leviers d'action que l'équipe pédagogique peut réellement activer, et les limites de l'explication (estimation, pas de lien de cause établi).
 - Contenu interdit : conclure à une cause, décider à la place de l'étudiant, proposer d'agir sur une variable immuable.
+
+Ne propose que des actions qui découlent de l'explication fournie.

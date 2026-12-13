@@ -63,12 +63,12 @@
   "classe_cible": "Dropout",
   "trouve": true,
   "essais": 1,
-  "proba_cible": 0.89,
+  "proba_cible": 0.904,
   "changements": [
    {
     "variable": "Curricular_units_2nd_sem_evaluations",
     "avant": 9.0,
-    "apres": 30.0
+    "apres": 10.0
    },
    {
     "variable": "Tuition_fees_up_to_date",
@@ -172,13 +172,8 @@
   "classe_cible": "Dropout",
   "trouve": true,
   "essais": 1,
-  "proba_cible": 0.717,
+  "proba_cible": 0.769,
   "changements": [
-   {
-    "variable": "Curricular_units_2nd_sem_evaluations",
-    "avant": 0.0,
-    "apres": 32.0
-   },
    {
     "variable": "Tuition_fees_up_to_date",
     "avant": 1.0,
@@ -308,12 +303,12 @@
   "classe_cible": "Graduate",
   "trouve": true,
   "essais": 2,
-  "proba_cible": 0.561,
+  "proba_cible": 0.611,
   "changements": [
    {
     "variable": "Curricular_units_2nd_sem_evaluations",
     "avant": 10.0,
-    "apres": 28.0
+    "apres": 14.0
    },
    {
     "variable": "Scholarship_holder",
