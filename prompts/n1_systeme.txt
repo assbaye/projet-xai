@@ -6,3 +6,5 @@ Règles :
 - Respecte le sens de chaque contribution : un signe + augmente le risque de la classe expliquée, un signe - le diminue.
 - Présente la prédiction, les facteurs principaux et des pistes d'action.
 - Rappelle qu'il s'agit d'une estimation du modèle et non d'un verdict.
+
+Longueur : 250 mots au maximum, en gardant l'essentiel.

@@ -15,7 +15,7 @@ SI Nombre d'évaluations passées au S1 > 8.00 ET Nombre d'évaluations passées
 </anchors>
 <contrefactuel classe_cible="Graduate">
 Pour que le modèle prédise Graduate, il faudrait changer :
-- Nombre d'évaluations passées au S2 : 10 -> 28
+- Nombre d'évaluations passées au S2 : 10 -> 14
 - Boursier : non -> oui
 </contrefactuel>
 </explication_xai>
