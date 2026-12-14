@@ -1,3 +1,7 @@
+<modele>
+{modele}
+</modele>
+
 <instance>
 {instance}
 </instance>
@@ -20,4 +24,4 @@
 {explication}
 </explication_a_evaluer>
 
-Évalue l'explication ci-dessus par rapport à la référence (instance, prédiction, sortie XAI, théorie du domaine).
+Évalue l'explication ci-dessus par rapport à la référence (modèle, instance, prédiction, sortie XAI, théorie du domaine).
