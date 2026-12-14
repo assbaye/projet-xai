@@ -23,3 +23,5 @@ tabulate
 dice-ml
 pandas==2.3.3
 jinja2
+streamlit
+plotly
