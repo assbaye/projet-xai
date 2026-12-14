@@ -95,7 +95,7 @@ def colonnes_groupes(df: pd.DataFrame, max_modalites: int = 20) -> list[str]:
     texte = [c for c in df.columns
              if (pd.api.types.is_object_dtype(df[c]) or pd.api.types.is_string_dtype(df[c]))
              and c != "explication"]
-    return [c for c in texte if 1 < df[c].nunique() <= max_modalites]
+    return [c for c in texte if 1 < df[c].astype(str).nunique() <= max_modalites]
 
 
 def completude(gen: pd.DataFrame, attendu: int = 225) -> pd.DataFrame:
