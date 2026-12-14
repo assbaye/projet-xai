@@ -66,7 +66,18 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
    Sortie : `outputs/generations/<fournisseur>__<modele>.jsonl`. Le champ `{modele}` des prompts vient de
    `prompts/description_modele.txt` ; la version de chaque prompt (`n2_95e39d1f`...) est un hachage des
    fichiers utilisés, journalisé avec chaque appel.
-6. Évaluation par le juge : à compléter
+6. Évaluation par le juge (bloc 7) : `src/juge.py`, à l'aveugle (ni le LLM générateur ni le niveau de prompt
+   ne sont transmis), température 0. Le juge compare chaque explication à l'instance, à la prédiction, à la
+   sortie XAI du type concerné et à la théorie du domaine, puis rend 5 notes de 1 à 5 (fidélité, absence
+   d'hallucination, respect de la théorie, adéquation au profil, actionnabilité), le verdict de chaque
+   affirmation et les erreurs graves. Il n'évalue jamais ses propres explications.
+   ```bash
+   python -m src.juge --provider <fournisseur> --model <modele> --dry-run    # plan, sans appel
+   python -m src.juge --provider <fournisseur> --model <modele>              # toutes les générations
+   python -m src.juge --provider <fournisseur> --model <modele> --generations groq__qwen-qwen3.8-27b
+   ```
+   Sorties : `outputs/judge/<fournisseur>__<modele>.jsonl` (détail) et `.csv` (notes à plat pour le bloc 8).
+   Explications : `docs/bloc7_juge.md`.
 7. Tableau de bord : à compléter
 
 ## Règles d'équipe
