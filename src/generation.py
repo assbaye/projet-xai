@@ -85,7 +85,7 @@ def plan(ids: list[str], types: list[str], niveaux: list[str]) -> list[tuple[str
 
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--provider", required=True, help="groq, mistral, gemini, openrouter, cerebras")
+    ap.add_argument("--provider", required=True, help="groq, mistral, gemini, openrouter, cerebras, deepseek")
     ap.add_argument("--model", required=True, help="identifiant exact du modèle chez le fournisseur")
     ap.add_argument("--jeu", default="evaluation", choices=["evaluation", "reglage", "tout"])
     ap.add_argument("--instances", nargs="*", help="sous-ensemble d'identifiants (ex. E01 E02)")
