@@ -122,6 +122,7 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--instances", nargs="*", help="sous-ensemble d'identifiants (ex. E01 E02)")
     ap.add_argument("--pause", type=float, default=2.0, help="secondes d'attente après chaque appel non mis en cache")
     ap.add_argument("--limite", type=int, default=None, help="nombre maximal de nouveaux appels")
+    ap.add_argument("--essais", type=int, default=6, help="tentatives par appel non mis en cache (1 = une seule, sans attente)")
     ap.add_argument("--dry-run", action="store_true", help="affiche le plan et un prompt sans appeler le LLM")
     args = ap.parse_args(argv)
 
@@ -191,11 +192,11 @@ def main(argv: list[str] | None = None) -> None:
         systeme, utilisateur = prompt_pour(r)
         try:
             rep = call_llm(args.provider, args.model, systeme, utilisateur, temperature=TEMPERATURE,
-                           prompt_version=version, tag=tag)
+                           prompt_version=version, tag=tag, max_retries=args.essais)
             lu = lire_reponse(extraire_json(rep["text"]) or {})
             if lu is None:                      # réponse illisible : un seul nouvel essai, JSON rappelé
                 rep = call_llm(args.provider, args.model, systeme, utilisateur + RAPPEL_JSON,
-                               temperature=TEMPERATURE, prompt_version=version + "_retry", tag=tag + ";retry")
+                               temperature=TEMPERATURE, prompt_version=version + "_retry", tag=tag + ";retry", max_retries=args.essais)
                 lu = lire_reponse(extraire_json(rep["text"]) or {})
         except Exception as e:                  # quota épuisé, erreur 5xx... : on continue
             echecs += 1
