@@ -107,3 +107,5 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
 - Graine aléatoire fixée à 42 partout.
 - Le jeu de test (30 %) ne sert jamais à l'entraînement ni à la sélection du modèle.
 - Aucune donnée personnelle réelle envoyée aux API.
+
+Note sur les scripts du juge : `src/judge.py` est la version utilisée pour tous les résultats du rapport (juge GLM, 528 explications). `src/juge.py` est le premier prototype du Bloc 7 ; il est conservé parce que `src/cas_usage.py` en importe les constantes.
