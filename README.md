@@ -78,6 +78,12 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
    ```
    Sorties : `outputs/judge/<fournisseur>__<modele>.jsonl` (détail) et `.csv` (notes à plat pour le bloc 8).
    Explications : `docs/bloc7_juge.md`.
+   Agrégats pour la comparaison des générateurs (moyennes par générateur, niveau et méthode,
+   cohérence, taux d'erreurs, test de Kruskal-Wallis ; Qwen exclu par défaut) :
+   ```bash
+   python src/agregats_juge.py --juge outputs/judge/<fournisseur>__<modele>.jsonl
+   ```
+   Sorties : `outputs/judge/agregats/` (CSV et `resume.md`).
 7. Tableau de bord : à compléter
 
 ## Règles d'équipe
