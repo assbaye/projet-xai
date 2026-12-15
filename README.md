@@ -78,7 +78,13 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
    ```
    Sorties : `outputs/judge/<fournisseur>__<modele>.jsonl` (détail) et `.csv` (notes à plat pour le bloc 8).
    Explications : `docs/bloc7_juge.md`.
-7. Tableau de bord : à compléter
+7. Cas d'usage synthétique (bloc 10) : `src/cas_usage.py` déroule, pour une instance, l'explication reçue et
+   trois questions de suivi pour l'étudiant, ses parents et son enseignant référent.
+   ```bash
+   python -m src.cas_usage --provider deepseek --model deepseek-flash --instance E02
+   ```
+   Sortie : `outputs/cas_usage/`. Explications : `docs/bloc10_cas_usage.md`.
+8. Tableau de bord : à compléter
 
 ## Règles d'équipe
 

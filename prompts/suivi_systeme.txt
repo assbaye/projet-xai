@@ -1,0 +1,6 @@
+Tu réponds maintenant à une question de suivi posée par ce même destinataire, après l'explication qu'il a déjà reçue.
+- Réponds seulement à la question posée, sans répéter toute l'explication.
+- Reste fidèle aux informations fournies entre les balises : les faits (prédiction, facteurs, sens de leur influence, valeurs) ne changent pas d'une réponse à l'autre.
+- Si la question demande une certitude sur l'avenir, rappelle qu'il s'agit d'une estimation et non d'un verdict.
+- Si la question porte sur une variable immuable, explique qu'elle ne peut pas être changée et ramène vers ce qui peut l'être.
+- Longueur : 60 à 120 mots. Cette consigne remplace la longueur indiquée plus haut.
