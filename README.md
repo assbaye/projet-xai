@@ -2,9 +2,9 @@
 
 Projet du module Introduction à l'XAI (Master 1 Informatique, 2026-2027).
 Prédire le décrochage étudiant, expliquer les prédictions (SHAP/LIME, Anchors, DiCE),
-puis les traduire pour des non-experts avec 3 LLMs à API gratuite, évalués par un LLM-juge indépendant.
+puis les traduire pour des non-experts avec 3 LLMs de familles différentes (Meta, Google, DeepSeek), évalués par un LLM-juge indépendant.
 
-Équipe : bayeass, Halimatou, Djiby. Rendu : 17 décembre 2026.
+Équipe : El Hadj Samba Syll, Alimatou Tall, Djiby Diop. Enseignant : Louenas Bounia.
 
 ## Installation
 
@@ -66,19 +66,39 @@ Télécharger `data.csv` (séparateur `;`) depuis https://archive.ics.uci.edu/da
    Sortie : `outputs/generations/<fournisseur>__<modele>.jsonl`. Le champ `{modele}` des prompts vient de
    `prompts/description_modele.txt` ; la version de chaque prompt (`n2_95e39d1f`...) est un hachage des
    fichiers utilisés, journalisé avec chaque appel.
-6. Évaluation par le juge (bloc 7) : `src/juge.py`, à l'aveugle (ni le LLM générateur ni le niveau de prompt
+6. Évaluation par le juge (bloc 7) : `src/judge.py`, à l'aveugle (ni le LLM générateur ni le niveau de prompt
    ne sont transmis), température 0. Le juge compare chaque explication à l'instance, à la prédiction, à la
    sortie XAI du type concerné et à la théorie du domaine, puis rend 5 notes de 1 à 5 (fidélité, absence
    d'hallucination, respect de la théorie, adéquation au profil, actionnabilité), le verdict de chaque
-   affirmation et les erreurs graves. Il n'évalue jamais ses propres explications.
+   affirmation et les erreurs graves. Le juge est d'une famille différente de celle des trois générateurs.
    ```bash
-   python -m src.juge --provider <fournisseur> --model <modele> --dry-run    # plan, sans appel
-   python -m src.juge --provider <fournisseur> --model <modele>              # toutes les générations
-   python -m src.juge --provider <fournisseur> --model <modele> --generations groq__qwen-qwen3.8-27b
+   python -m src.judge --provider nvidia --model z-ai/glm-5.3-flash --jeu evaluation --dry-run   # plan, sans appel
+   python -m src.judge --provider nvidia --model z-ai/glm-5.3-flash --jeu evaluation \
+       --generations outputs/generations/openrouter__meta-muse-ember-1.1-free.jsonl \
+                     outputs/generations/gemini__gemini-2.5-flash.jsonl \
+                     outputs/generations/deepseek__deepseek-flash.jsonl
    ```
-   Sorties : `outputs/judge/<fournisseur>__<modele>.jsonl` (détail) et `.csv` (notes à plat pour le bloc 8).
+   Options utiles : `--instances E01 E02` (sous-ensemble), `--essais N` (nombre de tentatives par appel),
+   `--pause S` (pause entre appels). Les appels déjà réussis sont relus depuis le cache (`cache/llm/`) : relancer la
+   même commande ne refait que les appels échoués. Sortie : `outputs/judge/<fournisseur>__<modele>.jsonl`.
    Explications : `docs/bloc7_juge.md`.
-7. Tableau de bord : à compléter
+7. Validation humaine (bloc 8) : `python -m src.echantillon_humain` tire 30 explications (graine 42, 10 par
+   générateur) et écrit `outputs/humain/relecture_30.csv` (feuille à noter, sans générateur ni notes du juge)
+   et `cle_relecture.csv` (correspondance, jamais montrée aux annotateurs). Deux membres notent chacun leur copie ;
+   `python -m src.accords --a outputs/humain/humain_alimatou.csv --b outputs/humain/humain_djiby.csv --juge outputs/judge/nvidia__z-ai-glm-5.3-flash.jsonl`
+   calcule le kappa pondéré, le Spearman et le biais du juge, et écrit `outputs/humain/accords.csv`.
+8. Tableau de bord : `streamlit run dashboard/app.py` (lecture seule des fichiers de `outputs/`). Onglets : vue
+   d'ensemble, une instance, comparaison des LLM, juge. Le bouton « Recharger les fichiers » relit `outputs/`.
+
+## Limites et choix assumés
+
+- Sur les 675 explications prévues, le juge GLM en a évalué 528 (les autres ont échoué en erreur 429 : serveur
+  gratuit saturé). Les moyennes portent sur ce sous-ensemble.
+- La campagne du LLM Groq (Qwen) a été abandonnée (118 explications sur 225) ; son fichier est conservé dans
+  `outputs/generations_abandonnees/` et n'est utilisé nulle part. Le générateur DeepSeek est une offre payante
+  financée par un membre de l'équipe ; les autres modèles sont gratuits.
+- Le juge est indulgent (effet plafond) : voir la section 6.4 du rapport.
+- Les clés API ne sont jamais versionnées (`.env` est ignoré ; modèle dans `.env.example`).
 
 ## Règles d'équipe
 
